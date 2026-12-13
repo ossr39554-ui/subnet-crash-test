@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ossr39554-ui/subnet-crash-test",
+  "visibility": "PUBLIC",
+  "anonymous_repository_http": 200,
+  "anonymous_raw_readme_http": 200,
+  "github_api_anonymous_status": 403,
+  "api_note": "anonymous API rate limit; public website and raw source accessible",
+  "files_published": 55,
+  "scope": "key code, tests, configs, lockfile, README"
+}

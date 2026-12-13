@@ -1,0 +1,692 @@
+{
+  "schemaVersion": "1.0",
+  "mode": "aligned",
+  "narrationStatus": "aligned-human-recording",
+  "narrationSourceFile": "assets/audio/narration-original.m4a",
+  "narrationCleanedFile": "./narration-cleaned.mp3",
+  "totalDuration": 154.767,
+  "notes": "Semantically aligned to real human recording after local ChatCut AI Voice Isolation and precision FFmpeg editorial cuts (10 stumbles/false starts + room noise & dead air removed).",
+  "scenes": [
+    {
+      "id": "scene-01",
+      "start": 0.0,
+      "end": 13.01,
+      "canonicalDuration": 12.0,
+      "anchors": [
+        {
+          "id": "impact",
+          "canonicalOffset": 3.6,
+          "actualOffset": 3.98,
+          "keyword": "每辆新车在上路之前，都要先撞一次墙。"
+        },
+        {
+          "id": "network-question",
+          "canonicalOffset": 7.8,
+          "actualOffset": 9.78,
+          "keyword": "那么，AI网络的激励机制呢？"
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "start": 13.01,
+      "end": 38.89,
+      "canonicalDuration": 23.0,
+      "anchors": [
+        {
+          "id": "strategies-enter",
+          "canonicalOffset": 6.2,
+          "actualOffset": 8.12,
+          "keyword": "刷速度、"
+        },
+        {
+          "id": "share-9163",
+          "canonicalOffset": 15.2,
+          "actualOffset": 14.83,
+          "keyword": "投机策略拿走了91.63%的收益，"
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "start": 38.89,
+      "end": 51.04,
+      "canonicalDuration": 13.0,
+      "anchors": [
+        {
+          "id": "brand-debut",
+          "canonicalOffset": 0.6,
+          "actualOffset": 0.15,
+          "keyword": "这就是 Subnet Crash Test，"
+        },
+        {
+          "id": "ui-showcase",
+          "canonicalOffset": 5.0,
+          "actualOffset": 4.78,
+          "keyword": "一个纯本地、"
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "start": 51.04,
+      "end": 67.67,
+      "canonicalDuration": 17.0,
+      "anchors": [
+        {
+          "id": "question-scale",
+          "canonicalOffset": 0.8,
+          "actualOffset": 0.15,
+          "keyword": "可是问题也来了，"
+        },
+        {
+          "id": "three-controls",
+          "canonicalOffset": 5.4,
+          "actualOffset": 6.63,
+          "keyword": "所以我们设置了单节点、同节点数、同预算三重公平对照。"
+        },
+        {
+          "id": "net-profit-eq",
+          "canonicalOffset": 13.0,
+          "actualOffset": 11.29,
+          "keyword": "扣除成本后，看的是可比条件下的净收益，而不是表面奖励。"
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "start": 67.67,
+      "end": 87.94,
+      "canonicalDuration": 30.0,
+      "anchors": [
+        {
+          "id": "unknown-strategy",
+          "canonicalOffset": 0.6,
+          "actualOffset": 0.15,
+          "keyword": "除了这四种已知套路，"
+        },
+        {
+          "id": "grid-180",
+          "canonicalOffset": 5.6,
+          "actualOffset": 4.34,
+          "keyword": "Adaptive"
+        },
+        {
+          "id": "obj-a-825",
+          "canonicalOffset": 15.2,
+          "actualOffset": 12.63,
+          "keyword": "它还会把谁赚得更多，"
+        },
+        {
+          "id": "obj-c-75",
+          "canonicalOffset": 22.2,
+          "actualOffset": 14.85,
+          "keyword": "和谁在单节点上真正占了便宜分开评估，"
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "start": 87.94,
+      "end": 107.94,
+      "canonicalDuration": 25.0,
+      "anchors": [
+        {
+          "id": "vars-expand",
+          "canonicalOffset": 0.5,
+          "actualOffset": 0.15,
+          "keyword": "单测一次还不够。"
+        },
+        {
+          "id": "scan-324",
+          "canonicalOffset": 7.6,
+          "actualOffset": 5.84,
+          "keyword": "跑了324组标准压力测试，"
+        },
+        {
+          "id": "boundary-n11",
+          "canonicalOffset": 15.4,
+          "actualOffset": 10.6,
+          "keyword": "临界边界分析还能直接标出，在指定的奖励池下，女巫扩张到第11个节点，诚实矿工就会首次转为亏损。"
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "start": 107.94,
+      "end": 135.18,
+      "canonicalDuration": 30.0,
+      "anchors": [
+        {
+          "id": "switch-b",
+          "canonicalOffset": 1.0,
+          "actualOffset": 2.62,
+          "keyword": "当我们切换到候选机制B，"
+        },
+        {
+          "id": "profit-960",
+          "canonicalOffset": 7.2,
+          "actualOffset": 7.9,
+          "keyword": "在单场景当中，"
+        },
+        {
+          "id": "climax-324-pass",
+          "canonicalOffset": 16.5,
+          "actualOffset": 13.34,
+          "keyword": "更关键的是，我们在完全相同的324组条件下重跑批量回归，"
+        },
+        {
+          "id": "adaptive-zero",
+          "canonicalOffset": 24.4,
+          "actualOffset": 21.98,
+          "keyword": "而在独立的自适应网络里，"
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "start": 135.18,
+      "end": 154.767,
+      "canonicalDuration": 15.0,
+      "anchors": [
+        {
+          "id": "tests-58",
+          "canonicalOffset": 0.5,
+          "actualOffset": 0.15,
+          "keyword": "整套工具纯前端离线运行，结果确定可复现，"
+        },
+        {
+          "id": "boundary-note",
+          "canonicalOffset": 6.2,
+          "actualOffset": 6.77,
+          "keyword": "它通过简化链下模型，不宣称实网绝对安全，"
+        },
+        {
+          "id": "brand-outro",
+          "canonicalOffset": 11.1,
+          "actualOffset": 15.487,
+          "keyword": "Brand Closing Lockup"
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "sceneId": "scene-01",
+      "sourceStart": 3.1,
+      "sourceEnd": 6.48,
+      "timelineStart": 0.6,
+      "timelineEnd": 3.98,
+      "text": "每辆新车在上路之前，都要先撞一次墙。"
+    },
+    {
+      "index": 2,
+      "sceneId": "scene-01",
+      "sourceStart": 6.88,
+      "sourceEnd": 7.38,
+      "timelineStart": 4.93,
+      "timelineEnd": 5.43,
+      "text": "为什么？"
+    },
+    {
+      "index": 3,
+      "sceneId": "scene-01",
+      "sourceStart": 7.7,
+      "sourceEnd": 11.6,
+      "timelineStart": 5.68,
+      "timelineEnd": 9.58,
+      "text": "因为你绝不想等到真正发生事故，才发现设计有漏洞。"
+    },
+    {
+      "index": 4,
+      "sceneId": "scene-01",
+      "sourceStart": 11.88,
+      "sourceEnd": 13.86,
+      "timelineStart": 9.93,
+      "timelineEnd": 11.91,
+      "text": "那么，AI网络的激励机制呢？"
+    },
+    {
+      "index": 5,
+      "sceneId": "scene-02",
+      "sourceStart": 15.44,
+      "sourceEnd": 17.18,
+      "timelineStart": 13.01,
+      "timelineEnd": 14.75,
+      "text": "在去中心化的AI子网里，"
+    },
+    {
+      "index": 6,
+      "sceneId": "scene-02",
+      "sourceStart": 17.56,
+      "sourceEnd": 19.24,
+      "timelineStart": 14.97,
+      "timelineEnd": 16.65,
+      "text": "矿工靠评分规则拿奖励。"
+    },
+    {
+      "index": 7,
+      "sceneId": "scene-02",
+      "sourceStart": 23.42,
+      "sourceEnd": 27.28,
+      "timelineStart": 16.97,
+      "timelineEnd": 20.83,
+      "text": "但如果规则偏重速度，又缺少质量门槛，会发生什么？"
+    },
+    {
+      "index": 8,
+      "sceneId": "scene-02",
+      "sourceStart": 28.32,
+      "sourceEnd": 29.02,
+      "timelineStart": 21.28,
+      "timelineEnd": 21.98,
+      "text": "刷速度、"
+    },
+    {
+      "index": 9,
+      "sceneId": "scene-02",
+      "sourceStart": 29.36,
+      "sourceEnd": 29.98,
+      "timelineStart": 22.18,
+      "timelineEnd": 22.8,
+      "text": "背题库、"
+    },
+    {
+      "index": 10,
+      "sceneId": "scene-02",
+      "sourceStart": 30.38,
+      "sourceEnd": 31.06,
+      "timelineStart": 23.0,
+      "timelineEnd": 23.68,
+      "text": "凑字数，"
+    },
+    {
+      "index": 11,
+      "sceneId": "scene-02",
+      "sourceStart": 31.34,
+      "sourceEnd": 33.42,
+      "timelineStart": 23.88,
+      "timelineEnd": 25.96,
+      "text": "甚至一个人多开十个低成本节点。"
+    },
+    {
+      "index": 12,
+      "sceneId": "scene-02",
+      "sourceStart": 34.78,
+      "sourceEnd": 36.02,
+      "timelineStart": 26.51,
+      "timelineEnd": 27.75,
+      "text": "在我们的基线模拟里，"
+    },
+    {
+      "index": 13,
+      "sceneId": "scene-02",
+      "sourceStart": 36.56,
+      "sourceEnd": 39.18,
+      "timelineStart": 27.99,
+      "timelineEnd": 30.61,
+      "text": "投机策略拿走了91.63%的收益，"
+    },
+    {
+      "index": 14,
+      "sceneId": "scene-02",
+      "sourceStart": 39.4,
+      "sourceEnd": 42.72,
+      "timelineStart": 30.89,
+      "timelineEnd": 34.21,
+      "text": "踏实干活的诚实矿工，却只剩下微薄的净收益。"
+    },
+    {
+      "index": 15,
+      "sceneId": "scene-02",
+      "sourceStart": 43.92,
+      "sourceEnd": 45.46,
+      "timelineStart": 34.86,
+      "timelineEnd": 36.4,
+      "text": "当低质量反而更赚钱，"
+    },
+    {
+      "index": 16,
+      "sceneId": "scene-02",
+      "sourceStart": 45.7,
+      "sourceEnd": 46.92,
+      "timelineStart": 36.62,
+      "timelineEnd": 37.84,
+      "text": "整个网络就会被带偏。"
+    },
+    {
+      "index": 17,
+      "sceneId": "scene-03",
+      "sourceStart": 47.52,
+      "sourceEnd": 49.48,
+      "timelineStart": 38.89,
+      "timelineEnd": 40.85,
+      "text": "这就是 Subnet Crash Test，"
+    },
+    {
+      "index": 18,
+      "sceneId": "scene-03",
+      "sourceStart": 49.8,
+      "sourceEnd": 51.88,
+      "timelineStart": 41.09,
+      "timelineEnd": 43.17,
+      "text": "子网激励机制碰撞实验室。"
+    },
+    {
+      "index": 19,
+      "sceneId": "scene-03",
+      "sourceStart": 52.98,
+      "sourceEnd": 54.05,
+      "timelineStart": 43.82,
+      "timelineEnd": 44.89,
+      "text": "一个纯本地、"
+    },
+    {
+      "index": 20,
+      "sceneId": "scene-03",
+      "sourceStart": 54.42,
+      "sourceEnd": 55.98,
+      "timelineStart": 45.07,
+      "timelineEnd": 46.63,
+      "text": "链下可复现的测试框架，"
+    },
+    {
+      "index": 21,
+      "sceneId": "scene-03",
+      "sourceStart": 58.88,
+      "sourceEnd": 62.1,
+      "timelineStart": 46.87,
+      "timelineEnd": 50.09,
+      "text": "帮助开发者在上线前，把自己的激励机制先撞一遍。"
+    },
+    {
+      "index": 22,
+      "sceneId": "scene-04",
+      "sourceStart": 62.66,
+      "sourceEnd": 63.82,
+      "timelineStart": 51.04,
+      "timelineEnd": 52.2,
+      "text": "可是问题也来了，"
+    },
+    {
+      "index": 23,
+      "sceneId": "scene-04",
+      "sourceStart": 64.54,
+      "sourceEnd": 66.92,
+      "timelineStart": 52.42,
+      "timelineEnd": 54.8,
+      "text": "多开节点赚得更多就一定是漏洞吗？"
+    },
+    {
+      "index": 24,
+      "sceneId": "scene-04",
+      "sourceStart": 67.3,
+      "sourceEnd": 67.82,
+      "timelineStart": 55.22,
+      "timelineEnd": 55.74,
+      "text": "不一定，"
+    },
+    {
+      "index": 25,
+      "sceneId": "scene-04",
+      "sourceStart": 68.06,
+      "sourceEnd": 69.52,
+      "timelineStart": 55.94,
+      "timelineEnd": 57.4,
+      "text": "那可能只是规模优势。"
+    },
+    {
+      "index": 26,
+      "sceneId": "scene-04",
+      "sourceStart": 71.72,
+      "sourceEnd": 76.14,
+      "timelineStart": 57.82,
+      "timelineEnd": 62.24,
+      "text": "所以我们设置了单节点、同节点数、同预算三重公平对照。"
+    },
+    {
+      "index": 27,
+      "sceneId": "scene-04",
+      "sourceStart": 76.68,
+      "sourceEnd": 80.92,
+      "timelineStart": 62.48,
+      "timelineEnd": 66.72,
+      "text": "扣除成本后，看的是可比条件下的净收益，而不是表面奖励。"
+    },
+    {
+      "index": 28,
+      "sceneId": "scene-05",
+      "sourceStart": 88.08,
+      "sourceEnd": 89.66,
+      "timelineStart": 67.67,
+      "timelineEnd": 69.25,
+      "text": "除了这四种已知套路，"
+    },
+    {
+      "index": 29,
+      "sceneId": "scene-05",
+      "sourceStart": 89.96,
+      "sourceEnd": 92.08,
+      "timelineStart": 69.49,
+      "timelineEnd": 71.61,
+      "text": "如果还有我们没想到的钻空子方式呢？"
+    },
+    {
+      "index": 30,
+      "sceneId": "scene-05",
+      "sourceStart": 99.1,
+      "sourceEnd": 100.08,
+      "timelineStart": 72.16,
+      "timelineEnd": 73.14,
+      "text": "Adaptive"
+    },
+    {
+      "index": 31,
+      "sceneId": "scene-05",
+      "sourceStart": 100.5,
+      "sourceEnd": 103.92,
+      "timelineStart": 73.26,
+      "timelineEnd": 76.68,
+      "text": "Exploit Finder 会在独立的双策略竞技场中，"
+    },
+    {
+      "index": 32,
+      "sceneId": "scene-05",
+      "sourceStart": 104.28,
+      "sourceEnd": 107.18,
+      "timelineStart": 76.9,
+      "timelineEnd": 79.8,
+      "text": "用确定性网络自动遍历180种候选策略。"
+    },
+    {
+      "index": 33,
+      "sceneId": "scene-05",
+      "sourceStart": 107.82,
+      "sourceEnd": 109.9,
+      "timelineStart": 80.45,
+      "timelineEnd": 82.53,
+      "text": "它还会把谁赚得更多，"
+    },
+    {
+      "index": 34,
+      "sceneId": "scene-05",
+      "sourceStart": 110.08,
+      "sourceEnd": 112.42,
+      "timelineStart": 82.67,
+      "timelineEnd": 85.01,
+      "text": "和谁在单节点上真正占了便宜分开评估，"
+    },
+    {
+      "index": 35,
+      "sceneId": "scene-05",
+      "sourceStart": 112.66,
+      "sourceEnd": 114.4,
+      "timelineStart": 85.25,
+      "timelineEnd": 86.99,
+      "text": "避免把规模收益误判成漏洞。"
+    },
+    {
+      "index": 36,
+      "sceneId": "scene-06",
+      "sourceStart": 115.56,
+      "sourceEnd": 116.92,
+      "timelineStart": 87.94,
+      "timelineEnd": 89.3,
+      "text": "单测一次还不够。"
+    },
+    {
+      "index": 37,
+      "sceneId": "scene-06",
+      "sourceStart": 123.0,
+      "sourceEnd": 127.06,
+      "timelineStart": 89.65,
+      "timelineEnd": 93.71,
+      "text": "我们把节点规模、奖励池、成本和表现波动组合起来，"
+    },
+    {
+      "index": 38,
+      "sceneId": "scene-06",
+      "sourceStart": 127.32,
+      "sourceEnd": 129.5,
+      "timelineStart": 93.93,
+      "timelineEnd": 96.11,
+      "text": "跑了324组标准压力测试，"
+    },
+    {
+      "index": 39,
+      "sceneId": "scene-06",
+      "sourceStart": 129.96,
+      "sourceEnd": 131.36,
+      "timelineStart": 96.39,
+      "timelineEnd": 97.79,
+      "text": "基线A全军覆没。"
+    },
+    {
+      "index": 40,
+      "sceneId": "scene-06",
+      "sourceStart": 133.6,
+      "sourceEnd": 141.8,
+      "timelineStart": 98.69,
+      "timelineEnd": 106.89,
+      "text": "临界边界分析还能直接标出，在指定的奖励池下，女巫扩张到第11个节点，诚实矿工就会首次转为亏损。"
+    },
+    {
+      "index": 41,
+      "sceneId": "scene-07",
+      "sourceStart": 142.62,
+      "sourceEnd": 145.04,
+      "timelineStart": 107.94,
+      "timelineEnd": 110.36,
+      "text": "找到问题，还要证明修复是真的有效。"
+    },
+    {
+      "index": 42,
+      "sceneId": "scene-07",
+      "sourceStart": 148.76,
+      "sourceEnd": 150.4,
+      "timelineStart": 110.71,
+      "timelineEnd": 112.35,
+      "text": "当我们切换到候选机制B，"
+    },
+    {
+      "index": 43,
+      "sceneId": "scene-07",
+      "sourceStart": 150.82,
+      "sourceEnd": 153.98,
+      "timelineStart": 112.57,
+      "timelineEnd": 115.73,
+      "text": "拉高准确率权重，再加上质量门槛和验证规则，"
+    },
+    {
+      "index": 44,
+      "sceneId": "scene-07",
+      "sourceStart": 154.36,
+      "sourceEnd": 155.42,
+      "timelineStart": 115.99,
+      "timelineEnd": 117.05,
+      "text": "在单场景当中，"
+    },
+    {
+      "index": 45,
+      "sceneId": "scene-07",
+      "sourceStart": 155.86,
+      "sourceEnd": 159.36,
+      "timelineStart": 117.23,
+      "timelineEnd": 120.73,
+      "text": "诚实矿工净收益从43.74跃升到960。"
+    },
+    {
+      "index": 46,
+      "sceneId": "scene-07",
+      "sourceStart": 163.72,
+      "sourceEnd": 167.72,
+      "timelineStart": 121.43,
+      "timelineEnd": 125.43,
+      "text": "更关键的是，我们在完全相同的324组条件下重跑批量回归，"
+    },
+    {
+      "index": 47,
+      "sceneId": "scene-07",
+      "sourceStart": 168.06,
+      "sourceEnd": 171.3,
+      "timelineStart": 125.88,
+      "timelineEnd": 129.12,
+      "text": "从0变成324项全部通过，新增0失败；"
+    },
+    {
+      "index": 48,
+      "sceneId": "scene-07",
+      "sourceStart": 171.76,
+      "sourceEnd": 173.16,
+      "timelineStart": 130.07,
+      "timelineEnd": 131.47,
+      "text": "而在独立的自适应网络里，"
+    },
+    {
+      "index": 49,
+      "sceneId": "scene-07",
+      "sourceStart": 173.46,
+      "sourceEnd": 175.92,
+      "timelineStart": 131.67,
+      "timelineEnd": 134.13,
+      "text": "低质量漏洞也从59降到了0。"
+    },
+    {
+      "index": 50,
+      "sceneId": "scene-08",
+      "sourceStart": 179.72,
+      "sourceEnd": 183.68,
+      "timelineStart": 135.18,
+      "timelineEnd": 139.14,
+      "text": "整套工具纯前端离线运行，结果确定可复现，"
+    },
+    {
+      "index": 51,
+      "sceneId": "scene-08",
+      "sourceStart": 183.92,
+      "sourceEnd": 186.14,
+      "timelineStart": 139.38,
+      "timelineEnd": 141.6,
+      "text": "58项引擎单元也全部测试通过。"
+    },
+    {
+      "index": 52,
+      "sceneId": "scene-08",
+      "sourceStart": 188.56,
+      "sourceEnd": 192.28,
+      "timelineStart": 142.1,
+      "timelineEnd": 145.82,
+      "text": "它通过简化链下模型，不宣称实网绝对安全，"
+    },
+    {
+      "index": 53,
+      "sceneId": "scene-08",
+      "sourceStart": 192.52,
+      "sourceEnd": 196.82,
+      "timelineStart": 146.06,
+      "timelineEnd": 150.36,
+      "text": "而是让子网开发者在部署前，更早、更系统地看见激励风险。"
+    }
+  ]
+}

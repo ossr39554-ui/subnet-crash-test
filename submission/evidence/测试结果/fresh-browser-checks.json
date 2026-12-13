@@ -1,0 +1,85 @@
+{
+  "browser": "Chromium via Playwright",
+  "viewportChecks": [
+    {
+      "view": "总览",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "机制设计",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "矿工模拟",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "攻击诊断",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "对比分析",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "view": "总览",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "机制设计",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "矿工模拟",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "攻击诊断",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "对比分析",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "view": "总览",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "view": "机制设计",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "view": "矿工模拟",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "view": "攻击诊断",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "view": "对比分析",
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "pageAndConsoleErrors": [],
+  "externalRequests": [],
+  "mainFlow": "A scan, B overview, matched regression",
+  "htmlPlayerLoaded": true,
+  "limits": "Automated browser checks and selected screenshots; no manual full audio listening or PowerPoint app inspection."
+}

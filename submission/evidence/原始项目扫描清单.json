@@ -1,0 +1,2382 @@
+[
+  {
+    "path": ".DS_Store",
+    "bytes": 6148,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 156,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/.gitignore",
+    "bytes": 2,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T04-39-12-318Z.log",
+    "bytes": 227,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T04-39-18-111Z.log",
+    "bytes": 2468,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T04-48-45-256Z.log",
+    "bytes": 11439,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T05-03-49-603Z.log",
+    "bytes": 227,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T05-27-12-823Z.log",
+    "bytes": 227,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T05-27-23-253Z.log",
+    "bytes": 1883,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T05-53-57-650Z.log",
+    "bytes": 227,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T05-54-58-962Z.log",
+    "bytes": 1755,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/console-2026-12-13T06-30-57-241Z.log",
+    "bytes": 227,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T04-39-12-685Z.yml",
+    "bytes": 9053,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T04-48-45-320Z.yml",
+    "bytes": 9760,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-03-49-955Z.yml",
+    "bytes": 9337,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-27-13-075Z.yml",
+    "bytes": 33123,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-27-23-753Z.yml",
+    "bytes": 37358,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-34-00-625Z.yml",
+    "bytes": 7831,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-34-09-921Z.yml",
+    "bytes": 9156,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-34-35-652Z.yml",
+    "bytes": 14132,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-53-57-948Z.yml",
+    "bytes": 7557,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-54-59-503Z.yml",
+    "bytes": 7833,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-55-31-232Z.yml",
+    "bytes": 28307,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T05-59-29-252Z.yml",
+    "bytes": 7833,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T06-11-12-727Z.yml",
+    "bytes": 7557,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T06-11-24-659Z.yml",
+    "bytes": 27501,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T06-14-44-605Z.yml",
+    "bytes": 7838,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T06-30-57-848Z.yml",
+    "bytes": 7562,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T06-32-36-035Z.yml",
+    "bytes": 7839,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".playwright-cli/page-2026-12-13T06-33-28-151Z.yml",
+    "bytes": 7839,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": ".workbuddy/memory/2026-12-13.md",
+    "bytes": 202,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "12月13日最终成品视频.mov",
+    "bytes": 82954734,
+    "category": "演示视频"
+  },
+  {
+    "path": "AGENTS.md",
+    "bytes": 5705,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "README.md",
+    "bytes": 7368,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "dist/assets/charts-vendor-CLmT4W08.js",
+    "bytes": 443932,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "dist/assets/index-C4V4BNn_.js",
+    "bytes": 103030,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "dist/assets/index-P0P5htvI.css",
+    "bytes": 47176,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "dist/assets/react-vendor-CgAsef98.js",
+    "bytes": 222260,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "dist/favicon.svg",
+    "bytes": 174,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "dist/index.html",
+    "bytes": 849,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "docs/ADAPTIVE_EXPLOIT_FINDER.md",
+    "bytes": 2310,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "bytes": 20642,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/DEVELOPMENT_STATUS.md",
+    "bytes": 12492,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/ENGINE_VALIDATION.md",
+    "bytes": 21074,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/ENGINE_VALIDATION_RESULTS.json",
+    "bytes": 87458,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/GLOBAL_LAYOUT_VERIFICATION.md",
+    "bytes": 5649,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PHASE04_COMPLETION_REPORT.md",
+    "bytes": 7957,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PHASE04_VALIDATION_RESULTS.json",
+    "bytes": 2070919,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PHASE05_BROWSER_RESULTS.json",
+    "bytes": 10292,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PHASE05_COMPLETION_REPORT.md",
+    "bytes": 10845,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PHASE05_VALIDATION_RESULTS.json",
+    "bytes": 3762,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PHASE_01_REQUIREMENTS.md",
+    "bytes": 30306,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/PROJECT_CONTEXT.md",
+    "bytes": 13714,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/UI_RECOVERY_VERIFICATION.md",
+    "bytes": 6687,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-12-13-phase-01.md",
+    "bytes": 1963,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "docs/superpowers/plans/2026-12-13-phase-02.md",
+    "bytes": 2739,
+    "category": "项目文档与实验记录"
+  },
+  {
+    "path": "eslint.config.js",
+    "bytes": 860,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "index.html",
+    "bytes": 584,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "output/.DS_Store",
+    "bytes": 6148,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/phase02-validation.log",
+    "bytes": 42130,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/adaptive-B.png",
+    "bytes": 123726,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/before-1280.png",
+    "bytes": 219982,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/before-1440.png",
+    "bytes": 256578,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/comparison-B-1440.png",
+    "bytes": 133130,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/comparison.png",
+    "bytes": 132566,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/dashboard-adaptive-desktop.png",
+    "bytes": 196339,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/dashboard-desktop.png",
+    "bytes": 189304,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/designer-1440.png",
+    "bytes": 157364,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/diagnostics.png",
+    "bytes": 294071,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/engine-validation-final.log",
+    "bytes": 42028,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/adaptive-1280.png",
+    "bytes": 118591,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/adaptive-1440.png",
+    "bytes": 150211,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/adaptive-1920.png",
+    "bytes": 183729,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/adaptive-2560.png",
+    "bytes": 215486,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/adaptive-320.png",
+    "bytes": 60706,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/adaptive-390.png",
+    "bytes": 75817,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1280-0.png",
+    "bytes": 100734,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1280-1.png",
+    "bytes": 110896,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1280-2.png",
+    "bytes": 96727,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1280-3.png",
+    "bytes": 96068,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1280-4.png",
+    "bytes": 89077,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1440-0.png",
+    "bytes": 143240,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1440-1.png",
+    "bytes": 145175,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1440-2.png",
+    "bytes": 121847,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1440-3.png",
+    "bytes": 131703,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1440-4.png",
+    "bytes": 109366,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1920-0.png",
+    "bytes": 179579,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1920-1.png",
+    "bytes": 161672,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1920-2.png",
+    "bytes": 137444,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1920-3.png",
+    "bytes": 156530,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-1920-4.png",
+    "bytes": 131604,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-2560-0.png",
+    "bytes": 221061,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-2560-1.png",
+    "bytes": 170287,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-2560-2.png",
+    "bytes": 158585,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-2560-3.png",
+    "bytes": 227226,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after-2560-4.png",
+    "bytes": 198170,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after.cjs",
+    "bytes": 2045,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after.json",
+    "bytes": 80260,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/after.log",
+    "bytes": 49050,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/assertions.json",
+    "bytes": 8859,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1280-0.png",
+    "bytes": 100078,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1280-1.png",
+    "bytes": 97891,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1280-2.png",
+    "bytes": 86617,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1280-3.png",
+    "bytes": 80121,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1280-4.png",
+    "bytes": 88246,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1440-0.png",
+    "bytes": 131986,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1440-1.png",
+    "bytes": 131729,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1440-2.png",
+    "bytes": 115558,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1440-3.png",
+    "bytes": 111972,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1440-4.png",
+    "bytes": 106778,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1920-0.png",
+    "bytes": 171365,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1920-1.png",
+    "bytes": 151579,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1920-2.png",
+    "bytes": 132216,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1920-3.png",
+    "bytes": 144654,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-1920-4.png",
+    "bytes": 127120,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-2560-0.png",
+    "bytes": 220399,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-2560-1.png",
+    "bytes": 170009,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-2560-2.png",
+    "bytes": 158859,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-2560-3.png",
+    "bytes": 213531,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before-2560-4.png",
+    "bytes": 180839,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before.cjs",
+    "bytes": 2030,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before.json",
+    "bytes": 70780,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/before.log",
+    "bytes": 43515,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/boundary-1280.png",
+    "bytes": 118481,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/boundary-1440.png",
+    "bytes": 135474,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/boundary-1920.png",
+    "bytes": 166661,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/boundary-2560.png",
+    "bytes": 240787,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/boundary-320.png",
+    "bytes": 46930,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/boundary-390.png",
+    "bytes": 65491,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/build.log",
+    "bytes": 573,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/diagnostic-expanded-1280.png",
+    "bytes": 98405,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/diagnostic-expanded-1440.png",
+    "bytes": 134945,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/diagnostic-expanded-1920.png",
+    "bytes": 155832,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/diagnostic-expanded-2560.png",
+    "bytes": 215486,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/diagnostic-expanded-320.png",
+    "bytes": 48657,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/diagnostic-expanded-390.png",
+    "bytes": 70408,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/engine-tests.log",
+    "bytes": 5408,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/experiment-1280.png",
+    "bytes": 89822,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/experiment-1440.png",
+    "bytes": 108004,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/experiment-1920.png",
+    "bytes": 138193,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/experiment-2560.png",
+    "bytes": 207042,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/experiment-320.png",
+    "bytes": 63287,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/experiment-390.png",
+    "bytes": 74029,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/explorer-1280.png",
+    "bytes": 89822,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/explorer-1440.png",
+    "bytes": 108004,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/explorer-1920.png",
+    "bytes": 138193,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/explorer-2560.png",
+    "bytes": 207042,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/explorer-320.png",
+    "bytes": 63287,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/explorer-390.png",
+    "bytes": 74029,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/final.cjs",
+    "bytes": 1519,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/final.json",
+    "bytes": 903,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/final.log",
+    "bytes": 2271,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/full-1440-0.png",
+    "bytes": 224500,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/full-1440-1.png",
+    "bytes": 159500,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/full-1440-2.png",
+    "bytes": 151611,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/full-1440-3.png",
+    "bytes": 827546,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/full-1440-4.png",
+    "bytes": 607118,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/heatmap-1280.png",
+    "bytes": 84986,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/heatmap-1440.png",
+    "bytes": 133022,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/heatmap-1920.png",
+    "bytes": 162442,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/heatmap-2560.png",
+    "bytes": 203457,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/heatmap-320.png",
+    "bytes": 61576,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/heatmap-390.png",
+    "bytes": 81145,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-320-0.png",
+    "bytes": 49525,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-320-1.png",
+    "bytes": 42750,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-320-2.png",
+    "bytes": 47425,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-320-3.png",
+    "bytes": 47438,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-320-4.png",
+    "bytes": 47080,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-390-0.png",
+    "bytes": 65310,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-390-1.png",
+    "bytes": 54266,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-390-2.png",
+    "bytes": 60991,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-390-3.png",
+    "bytes": 70408,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile-390-4.png",
+    "bytes": 61176,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile.cjs",
+    "bytes": 2021,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile.json",
+    "bytes": 39890,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/mobile.log",
+    "bytes": 25306,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/regression-1280.png",
+    "bytes": 93346,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/regression-1440.png",
+    "bytes": 121360,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/regression-1920.png",
+    "bytes": 152677,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/regression-2560.png",
+    "bytes": 198779,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/regression-320.png",
+    "bytes": 37344,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/regression-390.png",
+    "bytes": 57158,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-adaptive.jpg",
+    "bytes": 81060,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-after.jpg",
+    "bytes": 276802,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-boundary.jpg",
+    "bytes": 85655,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-diagnostic-expanded.jpg",
+    "bytes": 78071,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-experiment.jpg",
+    "bytes": 81821,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-explorer.jpg",
+    "bytes": 81196,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-full-1440.jpg",
+    "bytes": 73268,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-heatmap.jpg",
+    "bytes": 85311,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-mobile.jpg",
+    "bytes": 148139,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-regression.jpg",
+    "bytes": 78887,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-stress-A.jpg",
+    "bytes": 38910,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/review-stress.jpg",
+    "bytes": 81208,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-1280.png",
+    "bytes": 101792,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-1440.png",
+    "bytes": 124208,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-1920.png",
+    "bytes": 166661,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-2560.png",
+    "bytes": 240787,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-320.png",
+    "bytes": 40678,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-390.png",
+    "bytes": 63710,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-A-1280.png",
+    "bytes": 138011,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-A-1440.png",
+    "bytes": 162178,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-A-1920.png",
+    "bytes": 177083,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/stress-A-2560.png",
+    "bytes": 224961,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/workflows.cjs",
+    "bytes": 2777,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/workflows.json",
+    "bytes": 11169,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/layout-2026-12-13/workflows.log",
+    "bytes": 10424,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/mechanism.png",
+    "bytes": 157554,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/miners.png",
+    "bytes": 150461,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/no-allocation-1440.png",
+    "bytes": 233130,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/overview-1440.png",
+    "bytes": 167726,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/overview-B-1440.png",
+    "bytes": 225880,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/overview-mobile.png",
+    "bytes": 207070,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/overview-preview.png",
+    "bytes": 167857,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/overview.png",
+    "bytes": 221711,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase02-desktop.png",
+    "bytes": 138553,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-a-desktop.png",
+    "bytes": 382877,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-b-regression-desktop.png",
+    "bytes": 351003,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-browser-evidence.txt",
+    "bytes": 2023,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-designer-snapshot.txt",
+    "bytes": 9324,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-extreme.png",
+    "bytes": 477281,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-extremes-result.log",
+    "bytes": 4083,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-extremes.js",
+    "bytes": 4033,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-mobile.png",
+    "bytes": 374793,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-production-b.png",
+    "bytes": 342869,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-production-result.log",
+    "bytes": 3123,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase04-production.js",
+    "bytes": 3073,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-1440-0.png",
+    "bytes": 159523,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-1440-1.png",
+    "bytes": 149617,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-1440-2.png",
+    "bytes": 129740,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-1440-3.png",
+    "bytes": 135932,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-1440-4.png",
+    "bytes": 111926,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-320-0.png",
+    "bytes": 66099,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-320-1.png",
+    "bytes": 57118,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-320-2.png",
+    "bytes": 61259,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-320-3.png",
+    "bytes": 59981,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-320-4.png",
+    "bytes": 59660,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-b-stress.png",
+    "bytes": 2699142,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-before.png",
+    "bytes": 109920,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-charts-1440.png",
+    "bytes": 52024,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-charts-320.png",
+    "bytes": 45244,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-engine-validation.log",
+    "bytes": 43757,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-browser.log",
+    "bytes": 1039,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-build.log",
+    "bytes": 573,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-engine.log",
+    "bytes": 43748,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-lint.log",
+    "bytes": 49,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-release.png",
+    "bytes": 154659,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-tests.log",
+    "bytes": 5404,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-final-typecheck.log",
+    "bytes": 67,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-flows-result.log",
+    "bytes": 11021,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-flows.js",
+    "bytes": 8385,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-green.log",
+    "bytes": 5399,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-heatmap-320.png",
+    "bytes": 9287,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-layout-result.log",
+    "bytes": 10252,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-layout.js",
+    "bytes": 5996,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-red.log",
+    "bytes": 6324,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-release-validation.log",
+    "bytes": 3762,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-snapshot.txt",
+    "bytes": 9274,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/phase05-visual.log",
+    "bytes": 618,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/testing-1440.png",
+    "bytes": 150204,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/testing-B-1440.png",
+    "bytes": 352410,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/tests-final.log",
+    "bytes": 3902,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/tooltip-debug.png",
+    "bytes": 55691,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/tooltip-verification.log",
+    "bytes": 1078,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/verification-production.json",
+    "bytes": 4909,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/verification-production.log",
+    "bytes": 3494,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/verification.json",
+    "bytes": 4909,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/verification.log",
+    "bytes": 3471,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/verify-ui.cjs",
+    "bytes": 7495,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-0-1280.png",
+    "bytes": 214364,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-0-1440.png",
+    "bytes": 220707,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-0-1920.png",
+    "bytes": 225090,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-0-390.png",
+    "bytes": 190935,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-1-1280.png",
+    "bytes": 153219,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-1-1440.png",
+    "bytes": 157554,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-1-1920.png",
+    "bytes": 160193,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-1-390.png",
+    "bytes": 139448,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-2-1280.png",
+    "bytes": 149059,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-2-1440.png",
+    "bytes": 152545,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-2-1920.png",
+    "bytes": 153119,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-2-390.png",
+    "bytes": 128972,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-3-1280.png",
+    "bytes": 381304,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-3-1440.png",
+    "bytes": 384748,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-3-1920.png",
+    "bytes": 394496,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-3-390.png",
+    "bytes": 376873,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-4-1280.png",
+    "bytes": 128450,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-4-1440.png",
+    "bytes": 131934,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-4-1920.png",
+    "bytes": 135557,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/playwright/view-4-390.png",
+    "bytes": 118298,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/scripts/validate-engine.js",
+    "bytes": 3489,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/scripts/validate-release.js",
+    "bytes": 3883,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/scripts/validate-stress.js",
+    "bytes": 4160,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/components/Panel.js",
+    "bytes": 803,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/components/RegressionComparison.js",
+    "bytes": 10474,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/data/miners.js",
+    "bytes": 2025,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/data/presets.js",
+    "bytes": 1982,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/analyzer.js",
+    "bytes": 3872,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/boundary.js",
+    "bytes": 3996,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/comparisons.js",
+    "bytes": 4817,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/index.js",
+    "bytes": 750,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/optimizer.js",
+    "bytes": 6794,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/regression.js",
+    "bytes": 2914,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/rewards.js",
+    "bytes": 2422,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/scoring.js",
+    "bytes": 940,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/simulation.js",
+    "bytes": 1694,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/stress.js",
+    "bytes": 8877,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/types.js",
+    "bytes": 11,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/engine/validation.js",
+    "bytes": 3931,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/utils/format.js",
+    "bytes": 1893,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/utils/presentation.js",
+    "bytes": 5428,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/src/utils/weights.js",
+    "bytes": 2701,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/tests/economy.test.js",
+    "bytes": 3714,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/tests/optimizer.test.js",
+    "bytes": 3163,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/tests/phase02.test.js",
+    "bytes": 14534,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/tests/presentation.test.js",
+    "bytes": 1818,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/tests/release.test.js",
+    "bytes": 1384,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "output/tests/tests/stress.test.js",
+    "bytes": 10333,
+    "category": "历史验证及中间产物（选择性复用）"
+  },
+  {
+    "path": "package-lock.json",
+    "bytes": 147731,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "package.json",
+    "bytes": 1160,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "presentation/.DS_Store",
+    "bytes": 6148,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/DATA_SOURCES.md",
+    "bytes": 6107,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/NARRATION.md",
+    "bytes": 8995,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/NARRATION_FINAL.md",
+    "bytes": 7757,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/README.md",
+    "bytes": 4120,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/RECORDING_GUIDE.md",
+    "bytes": 3754,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/STORYBOARD.md",
+    "bytes": 8669,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/TELEPROMPTER.txt",
+    "bytes": 2475,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/VALIDATION.md",
+    "bytes": 14504,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/final-mix.wav",
+    "bytes": 29715342,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/narration-analysis.json",
+    "bytes": 14480,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/narration-cleaned.mp3",
+    "bytes": 3715820,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/narration-cleaned.wav",
+    "bytes": 29715278,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/narration-isolated.wav",
+    "bytes": 38144114,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/narration-original.m4a",
+    "bytes": 3237257,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/narration-original.mp3",
+    "bytes": 6359979,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/sound-effects.wav",
+    "bytes": 29715308,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/audio/soundtrack.wav",
+    "bytes": 29715308,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-01.png",
+    "bytes": 60422,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-02.png",
+    "bytes": 77990,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-03.png",
+    "bytes": 78982,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-04.png",
+    "bytes": 85537,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-05.png",
+    "bytes": 124285,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-06.png",
+    "bytes": 181173,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-07.png",
+    "bytes": 97189,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-08.png",
+    "bytes": 123114,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-09.png",
+    "bytes": 71066,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-10.png",
+    "bytes": 196362,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-11.png",
+    "bytes": 200219,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-12.png",
+    "bytes": 193559,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-13.png",
+    "bytes": 101554,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-14.png",
+    "bytes": 165655,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-15.png",
+    "bytes": 212588,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-16.png",
+    "bytes": 72918,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-17.png",
+    "bytes": 70137,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-18.png",
+    "bytes": 122011,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-19.png",
+    "bytes": 131771,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-20.png",
+    "bytes": 153422,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-21.png",
+    "bytes": 132606,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-22.png",
+    "bytes": 122121,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-23.png",
+    "bytes": 127411,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-24.png",
+    "bytes": 144060,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-25.png",
+    "bytes": 192625,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-26.png",
+    "bytes": 88700,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-27.png",
+    "bytes": 81081,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-28.png",
+    "bytes": 99202,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-29.png",
+    "bytes": 123071,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-30.png",
+    "bytes": 112352,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-31.png",
+    "bytes": 252887,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/kf-32.png",
+    "bytes": 62148,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/keyframes/preview-mode-1280x720.png",
+    "bytes": 98304,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/adaptive-a.png",
+    "bytes": 338715,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/comparison-ab.png",
+    "bytes": 297716,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/comparison-single-ab.png",
+    "bytes": 262474,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/designer-a.png",
+    "bytes": 347259,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/miners-a.png",
+    "bytes": 291010,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/overview-a.png",
+    "bytes": 338172,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/stress-a.png",
+    "bytes": 321995,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/ui/testing-a.png",
+    "bytes": 319103,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/assets/verification-report.json",
+    "bytes": 631,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/adaptive-a-HtVrFCz8.png",
+    "bytes": 338715,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/comparison-ab-BJkdmNeq.png",
+    "bytes": 297716,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/designer-a-DQAAUyS1.png",
+    "bytes": 347259,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/index-CsMkN2pO.css",
+    "bytes": 3560,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/index-DY54uLq_.js",
+    "bytes": 364630,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/miners-a-BzbkyC3h.png",
+    "bytes": 291010,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/overview-a-wuUkRHRq.png",
+    "bytes": 338172,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/stress-a-BXkRrszh.png",
+    "bytes": 321995,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/assets/testing-a-B9VbWKll.png",
+    "bytes": 319103,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/index.html",
+    "bytes": 434,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/narration-cleaned.mp3",
+    "bytes": 3715820,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/sound-effects-preview.wav",
+    "bytes": 5472044,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/subnet-crash-test-film.mp4",
+    "bytes": 12075509,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/subnet-crash-test-final.mp4",
+    "bytes": 14696036,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/subnet-crash-test-original.mp4",
+    "bytes": 12075509,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/dist/subnet-crash-test-sfx-edition.mp4",
+    "bytes": 12499465,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/index.html",
+    "bytes": 334,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/public/narration-cleaned.mp3",
+    "bytes": 3715820,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/analyze-narration.py",
+    "bytes": 7568,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/capture-keyframes.py",
+    "bytes": 9288,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/capture-ui-assets.py",
+    "bytes": 4681,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/edit-narration.py",
+    "bytes": 15266,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/export-mp4.py",
+    "bytes": 8192,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/generate-experiment-data.mjs",
+    "bytes": 24321,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/master-and-mix.py",
+    "bytes": 8625,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/scripts/render-audio.py",
+    "bytes": 23164,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/animations.ts",
+    "bytes": 2344,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/audio-cues.ts",
+    "bytes": 4162,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/audio.ts",
+    "bytes": 13002,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/components/FilmStage.tsx",
+    "bytes": 2786,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/components/Primitives.tsx",
+    "bytes": 6431,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/data/experiment-results.ts",
+    "bytes": 162111,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/data/narration-timing.json",
+    "bytes": 18265,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/design-tokens.ts",
+    "bytes": 1202,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/main.tsx",
+    "bytes": 361,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/player.tsx",
+    "bytes": 21870,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene01CrashBeforeFailure.tsx",
+    "bytes": 14757,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene02WhenIncentivesGoWrong.tsx",
+    "bytes": 20408,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene03IntroducingProduct.tsx",
+    "bytes": 9794,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene04FairComparison.tsx",
+    "bytes": 19794,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene05AdaptiveExploitFinder.tsx",
+    "bytes": 21762,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene06BatchStressAndBoundary.tsx",
+    "bytes": 20370,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene07RepairRetestVerify.tsx",
+    "bytes": 21128,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/scenes/Scene08BuiltForDevelopers.tsx",
+    "bytes": 9525,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/styles.css",
+    "bytes": 4513,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/timeline.ts",
+    "bytes": 5808,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/src/vite-env.d.ts",
+    "bytes": 38,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/storyboard-contact-sheet.png",
+    "bytes": 1442979,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/tsconfig.json",
+    "bytes": 509,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "presentation/vite.config.ts",
+    "bytes": 521,
+    "category": "HTML演示工程及媒体"
+  },
+  {
+    "path": "public/favicon.svg",
+    "bytes": 174,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "scripts/validate-engine.ts",
+    "bytes": 3932,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "scripts/validate-release.ts",
+    "bytes": 4056,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "scripts/validate-stress.ts",
+    "bytes": 4520,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/App.tsx",
+    "bytes": 14253,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/AdaptiveExploitCard.tsx",
+    "bytes": 14769,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/MechanismEditor.tsx",
+    "bytes": 11968,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/Metrics.tsx",
+    "bytes": 6204,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/MinerNetwork.tsx",
+    "bytes": 8478,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/Panel.tsx",
+    "bytes": 1132,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/RegressionComparison.tsx",
+    "bytes": 10503,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/RewardChart.tsx",
+    "bytes": 12102,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/RiskReport.tsx",
+    "bytes": 9679,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/StressHeatmap.tsx",
+    "bytes": 20236,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/layout/DashboardLayout.tsx",
+    "bytes": 1530,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/layout/Header.tsx",
+    "bytes": 3592,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/components/useStressFramework.ts",
+    "bytes": 5010,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/data/miners.ts",
+    "bytes": 2072,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/data/presets.ts",
+    "bytes": 2303,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/analyzer.ts",
+    "bytes": 4189,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/boundary.ts",
+    "bytes": 4709,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/comparisons.ts",
+    "bytes": 5033,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/index.ts",
+    "bytes": 949,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/optimizer.ts",
+    "bytes": 6625,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/regression.ts",
+    "bytes": 3350,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/rewards.ts",
+    "bytes": 2839,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/scoring.ts",
+    "bytes": 1496,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/simulation.ts",
+    "bytes": 1915,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/stress.ts",
+    "bytes": 9757,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/types.ts",
+    "bytes": 8553,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/engine/validation.ts",
+    "bytes": 3941,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/index.css",
+    "bytes": 49979,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/main.tsx",
+    "bytes": 301,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/utils/format.ts",
+    "bytes": 1896,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/utils/presentation.ts",
+    "bytes": 5463,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "src/utils/weights.ts",
+    "bytes": 3053,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tests/economy.test.ts",
+    "bytes": 3647,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tests/optimizer.test.ts",
+    "bytes": 3139,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tests/phase02.test.ts",
+    "bytes": 14647,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tests/presentation.test.ts",
+    "bytes": 1854,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tests/release.test.ts",
+    "bytes": 1325,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tests/stress.test.ts",
+    "bytes": 10504,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tsconfig.app.json",
+    "bytes": 616,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tsconfig.json",
+    "bytes": 107,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tsconfig.node.json",
+    "bytes": 496,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "tsconfig.test.json",
+    "bytes": 278,
+    "category": "项目源代码或配置"
+  },
+  {
+    "path": "vite.config.ts",
+    "bytes": 510,
+    "category": "项目源代码或配置"
+  }
+]

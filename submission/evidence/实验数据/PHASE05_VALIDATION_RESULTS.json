@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Tokyo",
+  "node": "v26.5.0",
+  "note": "Real deterministic engine; Node warmed measurements, separate from browser timings. No engine/preset/cost changes.",
+  "presets": [
+    {
+      "config": {
+        "accuracyWeight": 0.3,
+        "speedWeight": 0.5,
+        "completenessWeight": 0.2,
+        "qualityThreshold": 0,
+        "rewardExponent": 1,
+        "rewardPool": 1000,
+        "hiddenTestEnabled": false,
+        "contentValidationEnabled": false,
+        "sybilMultiplier": 10,
+        "seed": 42
+      },
+      "staticStatuses": [
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "honestOperatorProfit": 43.743842364532014,
+      "adversarialRewardShare": 0.916256157635468,
+      "adaptive": {
+        "evaluated": 180,
+        "found": true,
+        "count": 59,
+        "gain": 75.13157894736838
+      },
+      "batch": {
+        "pass": 0,
+        "fail": 324,
+        "na": 0,
+        "passRate": 0
+      },
+      "boundary": {
+        "firstSybilExploit": 1,
+        "firstHonestLoss": null,
+        "exponentRiskIntervals": [
+          {
+            "start": 1,
+            "end": 5
+          }
+        ]
+      },
+      "nodeTiming": {
+        "singleIncludingAdaptive": {
+          "medianMs": 1.2744585000000015,
+          "p95Ms": 1.4814170000000004,
+          "warmups": 5,
+          "runs": 20
+        },
+        "batch324": {
+          "medianMs": 10.060812499999997,
+          "p95Ms": 10.747208999999998,
+          "warmups": 5,
+          "runs": 20
+        }
+      }
+    },
+    {
+      "config": {
+        "accuracyWeight": 0.7,
+        "speedWeight": 0.1,
+        "completenessWeight": 0.2,
+        "qualityThreshold": 75,
+        "rewardExponent": 2,
+        "rewardPool": 1000,
+        "hiddenTestEnabled": true,
+        "contentValidationEnabled": true,
+        "sybilMultiplier": 10,
+        "seed": 42
+      },
+      "staticStatuses": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "honestOperatorProfit": 960,
+      "adversarialRewardShare": 0,
+      "adaptive": {
+        "evaluated": 180,
+        "found": false,
+        "count": 0,
+        "gain": 0
+      },
+      "batch": {
+        "pass": 324,
+        "fail": 0,
+        "na": 0,
+        "passRate": 1
+      },
+      "boundary": {
+        "firstSybilExploit": null,
+        "firstHonestLoss": null,
+        "exponentRiskIntervals": []
+      },
+      "nodeTiming": {
+        "singleIncludingAdaptive": {
+          "medianMs": 1.2503749999999911,
+          "p95Ms": 1.6019579999999678,
+          "warmups": 5,
+          "runs": 20
+        },
+        "batch324": {
+          "medianMs": 9.451771000000065,
+          "p95Ms": 14.554709000000003,
+          "warmups": 5,
+          "runs": 20
+        }
+      }
+    }
+  ],
+  "pool500Boundary": {
+    "n": 11,
+    "previousProfit": 1.8719211822660071,
+    "firstLoss": -0.6683804627249401
+  },
+  "allZero": {
+    "allocation": "none",
+    "undistributed": 1000,
+    "honestProfit": -40,
+    "statuses": [
+      "N/A",
+      "N/A",
+      "N/A",
+      "N/A"
+    ]
+  },
+  "regression": {
+    "transitions": {
+      "PASS → PASS": 0,
+      "PASS → FAIL": 0,
+      "PASS → N/A": 0,
+      "FAIL → PASS": 324,
+      "FAIL → FAIL": 0,
+      "FAIL → N/A": 0,
+      "N/A → PASS": 0,
+      "N/A → FAIL": 0,
+      "N/A → N/A": 0
+    },
+    "nodeTiming": {
+      "medianMs": 19.651791999999887,
+      "p95Ms": 24.504583999999795,
+      "warmups": 5,
+      "runs": 20
+    }
+  },
+  "selfRegression": {
+    "PASS → PASS": 324,
+    "PASS → FAIL": 0,
+    "PASS → N/A": 0,
+    "FAIL → PASS": 0,
+    "FAIL → FAIL": 0,
+    "FAIL → N/A": 0,
+    "N/A → PASS": 0,
+    "N/A → FAIL": 0,
+    "N/A → N/A": 0
+  }
+}

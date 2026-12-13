@@ -1,23 +1,29 @@
 # Subnet Crash Test
 
-**子网激励机制碰撞实验室** · Break Your Incentives Before Others Do.
+**子网激励机制碰撞实验室** — Break Your Incentives Before Others Do.
 
-作者：Julian Sol｜极光实验室 Aurora Lab（单人项目）
+**极光实验室 Aurora Lab · Julian Sol（单人项目）**  
+WeChat: ChasingAurora888
 
-浏览器内的 Bittensor 子网激励规则链下测试原型。提供机制编辑、五类策略仿真、四项静态诊断、公平资源对照、180 候选独立搜索、324 场景 Standard Scan、边界/热力图和配对回归。
+Bittensor 子网激励规则的链下对抗测试工具，提供经济仿真、公平资源比较、180候选独立搜索、324静态场景、热力图、临界边界和配对回归。全部输入是假设性性能/成本，奖励是虚拟单位，有限实验不构成真实网络安全认证。
 
-## Run
+## 参赛入口 / Submission
 
-Node.js `^20.19.0 || >=22.12.0` and npm.
+- **Project MVP:** https://ossr39554-ui.github.io/subnet-crash-test/
+- **Ideathon Proposal:** [项目方案（在线可读）](submission/proposal/项目方案.md) · [PDF](submission/proposal/项目方案.pdf)
+- **Demo Deck:** [路演 PDF](submission/deck/演示文稿.pdf) · [可编辑 PPTX](submission/deck/演示文稿.pptx)
+- **讲解视频与完整交付包:** [GitHub Release](https://github.com/ossr39554-ui/subnet-crash-test/releases/tag/v0.9.0-submission)
+- **实验与技术证据:** [原始数据、图表和验证日志](submission/evidence/)
+- **路演辅助材料:** [讲稿、演示顺序及问答](submission/pitch/)
+
+## 本地运行与复现
+
+Node.js `^20.19.0 || >=22.12.0`，npm，无需环境变量或密钥。
 
 ```sh
 npm ci
 npm run dev
 ```
-
-打开 Vite 输出的本地 URL。无需 .env、密钥、后端、钱包或外部 API。首次安装依赖需要网络，应用运行后无 CDN 依赖。
-
-## Verify
 
 ```sh
 npm run typecheck
@@ -28,20 +34,12 @@ npm run build
 npm run preview
 ```
 
-`npm run validate:engine -- --record` 生成完整 A/B 与压力实验 JSON 到 docs/。先运行 test:engine 后，也可 `node output/tests/scripts/validate-release.js` 生成紧凑发布记录。默认验证仅打印结果。
+首次安装需要网络，运行不依赖外部 API 或 CDN。默认 A 展示风险；点击批量压力测试，再切到候选 B，在对比分析运行批量回归。输入改变后旧批次标记 Outdated，刷新重置实验。Deep Scan 未实现。
 
-## Use
+当前58项测试通过。A/B默认静态0/4对4/4；324静态场景PASS为0对324；另一个独立180候选搜索空间合格攻击为59对0。Standard Scan关闭自适应搜索。
 
-1. 默认机制 A 查看静态风险和独立自适应搜索。
-2. 在机制设计编辑权重、质量门槛、奖励指数及实验假设。
-3. 点击批量压力测试运行 324 个静态场景及独立边界/热力图。
-4. 切到候选缓解机制 B，在对比分析运行同条件批量回归。
-5. 输入变更后旧批次标为 Outdated，需重跑；刷新不保存实验。Deep Scan 未实现。
+`src/engine/index.ts` 是纯函数引擎入口，`src/engine/types.ts` 定义契约。动画源码见 `presentation/`；原始私人配音和中间音轨不公开，成品视频保留在Release。完整实验复现说明见 `submission/evidence/复现说明.md`。
 
-## Boundaries
+## 范围
 
-全部性能和成本为可编辑实验假设，奖励/利润为虚拟单位。非官方 Bittensor / Yuma 公式，无真实网络部署。A/B：静态 0/4 对 4/4，324 场景 PASS 0 对 324，另一个独立 180 候选空间合格攻击 59 对 0。仅是有限模型结果，不构成真实网络安全认证、连续空间最优或市场验证。
-
-React + Vite + strict TypeScript + Tailwind v4 + Recharts。`src/engine/types.ts` 为契约，`src/engine/index.ts` 为公开入口。纯函数、确定性、输入不变；UI 不复制经济逻辑。Standard Scan 关闭自适应搜索。
-
-此公开仓库按作者要求只保留关键代码、测试、配置与运行说明。正式方案、Deck、视频和完整证据在独立交付包中，不在此仓库。公开可读不等于另行授予开源许可证。
+无真实子网部署、TAO交易、真实隐藏测试服务或链上惩罚。商业模式与真实机制适配仍属规划。公开可读不等于另行授予开源许可证。

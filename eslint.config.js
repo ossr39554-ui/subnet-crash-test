@@ -5,7 +5,7 @@ import reactHooks from 'eslint-plugin-react-hooks';
 import reactRefresh from 'eslint-plugin-react-refresh';
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', 'output/**', '.workbuddy/**', '.playwright-cli/**'] },
+  { ignores: ['**/dist/**', 'site/**', 'submission/**', 'output/**', '.workbuddy/**', '.playwright-cli/**'] },
   js.configs.recommended,
   { files: ['presentation/scripts/**/*.mjs'], languageOptions: { globals: globals.node } },
   ...tseslint.configs.recommended,

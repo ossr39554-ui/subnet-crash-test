@@ -1,0 +1,26 @@
+[
+  {
+    "check": "install",
+    "exit_code": 0
+  },
+  {
+    "check": "typecheck",
+    "exit_code": 0
+  },
+  {
+    "check": "lint",
+    "exit_code": 0
+  },
+  {
+    "check": "tests",
+    "exit_code": 0
+  },
+  {
+    "check": "engine",
+    "exit_code": 0
+  },
+  {
+    "check": "build",
+    "exit_code": 0
+  }
+]

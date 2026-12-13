@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Tokyo",
+  "environment": "Chromium, Vite production preview, loopback, no throttling; automation timings exclude narration",
+  "flows": {
+    "errors": [],
+    "warnings": [],
+    "requests": [
+      "http://127.0.0.1:4185/",
+      "http://127.0.0.1:4185/assets/index-BtQzL5Pe.js",
+      "http://127.0.0.1:4185/assets/react-vendor-CgAsef98.js",
+      "http://127.0.0.1:4185/assets/charts-vendor-CLmT4W08.js",
+      "http://127.0.0.1:4185/assets/index-Dex4GQRl.css",
+      "http://127.0.0.1:4185/favicon.svg",
+      "http://127.0.0.1:4185/favicon.svg"
+    ],
+    "checks": [
+      "initial A static 0/4",
+      "keyboard linked weights stay 100%",
+      "maximum Sybil keyboard control",
+      "miner network updated",
+      "chart uses updated count",
+      "adaptive arena visible",
+      "A heatmap 20 FAIL",
+      "A starts at n=1",
+      "A p1-5 risk",
+      "repeat scan isolated",
+      "selected experiment snapshot",
+      "changed miners warning",
+      "no false identical label",
+      "saved independent baseline",
+      "baseline reset restores default miners",
+      "changed assumptions mark scan Outdated",
+      "B static 4/4",
+      "B adaptive no qualifying exploit",
+      "B heatmap 20 PASS",
+      "B no boundary in range",
+      "baseline change marks regression Outdated",
+      "B self comparison no false improvement",
+      "no allocation warning",
+      "negative honest profit retains costs",
+      "N/A diagnostic",
+      "N/A excluded from denominator",
+      "no-allocation matrix N/A",
+      "reset current config",
+      "zero app/console errors",
+      "zero console warnings",
+      "no external requests"
+    ],
+    "demos": [
+      {
+        "run": 1,
+        "automationWallMs": 1155,
+        "refreshes": 0,
+        "fixed": 324
+      },
+      {
+        "run": 2,
+        "automationWallMs": 662,
+        "refreshes": 0,
+        "fixed": 324
+      }
+    ],
+    "timings": {
+      "sliderToPaintMs": 20,
+      "A": "实际计算：批量 11.60 ms · 热力图 0.70 ms · 临界扫描 1.40 ms · 总墙钟 125.80 ms · 最大 12 场景分片 0.90 ms。",
+      "ARepeat": "实际计算：批量 10.10 ms · 热力图 0.60 ms · 临界扫描 1.00 ms · 总墙钟 124.30 ms · 最大 12 场景分片 0.50 ms。",
+      "B": "实际计算：批量 10.70 ms · 热力图 0.60 ms · 临界扫描 2.60 ms · 总墙钟 269.90 ms · 最大 12 场景分片 0.50 ms。",
+      "regression": "回归计算 17.00 ms · 墙钟 478.50 ms · 最大分片 0.50 ms。"
+    },
+    "load": {
+      "domContentLoadedMs": 20,
+      "loadMs": 20,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4185/assets/index-BtQzL5Pe.js",
+          "bytes": 300,
+          "durationMs": 1.1999999284744263
+        },
+        {
+          "name": "http://127.0.0.1:4185/assets/index-Dex4GQRl.css",
+          "bytes": 300,
+          "durationMs": 1.7000000476837158
+        },
+        {
+          "name": "http://127.0.0.1:4185/assets/react-vendor-CgAsef98.js",
+          "bytes": 300,
+          "durationMs": 1.5
+        },
+        {
+          "name": "http://127.0.0.1:4185/assets/charts-vendor-CLmT4W08.js",
+          "bytes": 300,
+          "durationMs": 2.3000000715255737
+        },
+        {
+          "name": "http://127.0.0.1:4185/favicon.svg",
+          "bytes": 300,
+          "durationMs": 0.8999999761581421
+        }
+      ]
+    }
+  },
+  "layoutsAndKeyboard": {
+    "layouts": [
+      {
+        "width": 1440,
+        "view": "总览",
+        "viewport": 1440,
+        "document": 1440,
+        "truncated": []
+      },
+      {
+        "width": 1440,
+        "view": "机制设计",
+        "viewport": 1440,
+        "document": 1440,
+        "truncated": []
+      },
+      {
+        "width": 1440,
+        "view": "矿工模拟",
+        "viewport": 1440,
+        "document": 1440,
+        "truncated": []
+      },
+      {
+        "width": 1440,
+        "view": "攻击诊断",
+        "viewport": 1440,
+        "document": 1440,
+        "truncated": []
+      },
+      {
+        "width": 1440,
+        "view": "对比分析",
+        "viewport": 1440,
+        "document": 1440,
+        "truncated": []
+      },
+      {
+        "width": 1280,
+        "view": "总览",
+        "viewport": 1280,
+        "document": 1280,
+        "truncated": []
+      },
+      {
+        "width": 1280,
+        "view": "机制设计",
+        "viewport": 1280,
+        "document": 1280,
+        "truncated": []
+      },
+      {
+        "width": 1280,
+        "view": "矿工模拟",
+        "viewport": 1280,
+        "document": 1280,
+        "truncated": []
+      },
+      {
+        "width": 1280,
+        "view": "攻击诊断",
+        "viewport": 1280,
+        "document": 1280,
+        "truncated": []
+      },
+      {
+        "width": 1280,
+        "view": "对比分析",
+        "viewport": 1280,
+        "document": 1280,
+        "truncated": []
+      },
+      {
+        "width": 1024,
+        "view": "总览",
+        "viewport": 1024,
+        "document": 1024,
+        "truncated": []
+      },
+      {
+        "width": 1024,
+        "view": "机制设计",
+        "viewport": 1024,
+        "document": 1024,
+        "truncated": []
+      },
+      {
+        "width": 1024,
+        "view": "矿工模拟",
+        "viewport": 1024,
+        "document": 1024,
+        "truncated": []
+      },
+      {
+        "width": 1024,
+        "view": "攻击诊断",
+        "viewport": 1024,
+        "document": 1024,
+        "truncated": []
+      },
+      {
+        "width": 1024,
+        "view": "对比分析",
+        "viewport": 1024,
+        "document": 1024,
+        "truncated": []
+      },
+      {
+        "width": 390,
+        "view": "总览",
+        "viewport": 390,
+        "document": 390,
+        "truncated": []
+      },
+      {
+        "width": 390,
+        "view": "机制设计",
+        "viewport": 390,
+        "document": 390,
+        "truncated": []
+      },
+      {
+        "width": 390,
+        "view": "矿工模拟",
+        "viewport": 390,
+        "document": 390,
+        "truncated": []
+      },
+      {
+        "width": 390,
+        "view": "攻击诊断",
+        "viewport": 390,
+        "document": 390,
+        "truncated": []
+      },
+      {
+        "width": 390,
+        "view": "对比分析",
+        "viewport": 390,
+        "document": 390,
+        "truncated": []
+      },
+      {
+        "width": 320,
+        "view": "总览",
+        "viewport": 320,
+        "document": 320,
+        "truncated": []
+      },
+      {
+        "width": 320,
+        "view": "机制设计",
+        "viewport": 320,
+        "document": 320,
+        "truncated": []
+      },
+      {
+        "width": 320,
+        "view": "矿工模拟",
+        "viewport": 320,
+        "document": 320,
+        "truncated": []
+      },
+      {
+        "width": 320,
+        "view": "攻击诊断",
+        "viewport": 320,
+        "document": 320,
+        "truncated": []
+      },
+      {
+        "width": 320,
+        "view": "对比分析",
+        "viewport": 320,
+        "document": 320,
+        "truncated": []
+      }
+    ],
+    "keyboard": [
+      "slider arrow key changes value",
+      "slider visible focus",
+      "slider has associated label",
+      "tooltip visible on keyboard focus",
+      "focused tooltip accessible name",
+      "Tab returns from tooltip to slider",
+      "switch Space keyboard control",
+      "chart tooltip responds to keyboard arrows",
+      "Tab skips hidden view controls",
+      "heatmap exposes full tooltip to assistive tech",
+      "heatmap Enter opens detail",
+      "heatmap hover tooltip",
+      "select visible keyboard focus",
+      "in-flight snapshot marked Outdated after preset switch",
+      "in-flight run remains captured A",
+      "refresh restores deterministic A overview",
+      "no console errors or warnings across layouts/keyboard"
+    ],
+    "errors": [],
+    "load": {
+      "domContentLoadedMs": 22.200000047683716,
+      "loadMs": 22.300000071525574,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4185/assets/index-BtQzL5Pe.js",
+          "transferBytes": 29799,
+          "durationMs": 5.300000071525574
+        },
+        {
+          "name": "http://127.0.0.1:4185/assets/react-vendor-CgAsef98.js",
+          "transferBytes": 69425,
+          "durationMs": 8.899999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4185/assets/index-Dex4GQRl.css",
+          "transferBytes": 9884,
+          "durationMs": 4.299999952316284
+        },
+        {
+          "name": "http://127.0.0.1:4185/assets/charts-vendor-CLmT4W08.js",
+          "transferBytes": 128520,
+          "durationMs": 12.399999976158142
+        },
+        {
+          "name": "http://127.0.0.1:4185/favicon.svg",
+          "transferBytes": 474,
+          "durationMs": 2.100000023841858
+        }
+      ]
+    },
+    "tabSteps": [
+      {
+        "tag": "BUTTON",
+        "text": "B候选缓解机制",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "重置配置",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "批量压力测试324 场景",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "总览",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "机制设计",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "矿工模拟",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "攻击诊断",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "对比分析",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "查看诊断",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "按运营者",
+        "visible": true
+      },
+      {
+        "tag": "BUTTON",
+        "text": "按节点",
+        "visible": true
+      },
+      {
+        "tag": "svg",
+        "text": "0306090120诚实矿工速度博弈答案记忆内容填充Sybil (10)",
+        "visible": true
+      }
+    ]
+  },
+  "finalProductionSmoke": {
+    "result": "PASS",
+    "issues": [],
+    "version": "v0.9 RC",
+    "note": "Fresh production build, reload A, switch B, reset A."
+  }
+}

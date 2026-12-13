@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "checks": {
+    "json": 27,
+    "png": 25,
+    "pdf": 2,
+    "pptx": 1
+  },
+  "sensitive_findings": [],
+  "original_project_files_changed": [],
+  "core_source_matches_original": true,
+  "limits": "Pattern-based secret scan, not proof against unknown secret formats. Author-supplied contest contact retained. No original native PowerPoint/device or full manual audio review."
+}

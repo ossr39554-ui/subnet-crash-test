@@ -1,0 +1,44 @@
+[
+  {
+    "check": "typecheck",
+    "command": "npm run typecheck",
+    "exit_code": 0,
+    "seconds": 1.025
+  },
+  {
+    "check": "lint",
+    "command": "npm run lint",
+    "exit_code": 0,
+    "seconds": 1.977
+  },
+  {
+    "check": "engine-tests",
+    "command": "npm run test:engine",
+    "exit_code": 0,
+    "seconds": 0.939
+  },
+  {
+    "check": "engine-validation",
+    "command": "npm run validate:engine",
+    "exit_code": 0,
+    "seconds": 2.131
+  },
+  {
+    "check": "production-build",
+    "command": "npm run build",
+    "exit_code": 0,
+    "seconds": 2.43
+  },
+  {
+    "check": "presentation-typecheck",
+    "command": "npx tsc -p presentation/tsconfig.json --noEmit",
+    "exit_code": 0,
+    "seconds": 0.947
+  },
+  {
+    "check": "presentation-build",
+    "command": "npx vite build --config presentation/vite.config.ts",
+    "exit_code": 0,
+    "seconds": 0.933
+  }
+]

@@ -1,0 +1,1045 @@
+{
+  "description": "All delivered files except this manifest itself; SHA-256 before ZIP creation.",
+  "files": [
+    {
+      "path": "00_README.md",
+      "bytes": 4884,
+      "sha256": "564ed3df5ad0bc8b217e32794ca84c73c3f48cc9e880165b48ece19bf8bb1c75"
+    },
+    {
+      "path": "01_Project_Proposal/项目方案.md",
+      "bytes": 13263,
+      "sha256": "f405cbb10e5f21ab5ba20a6d6a3324b660a3707ea822de9d988741c9842761ff"
+    },
+    {
+      "path": "01_Project_Proposal/项目方案.pdf",
+      "bytes": 1130674,
+      "sha256": "f9b44cd9e85d16bf5920a1939668a4a308404aba5f70965145f9189b5ab92620"
+    },
+    {
+      "path": "02_Presentation/演示文稿.pdf",
+      "bytes": 386138,
+      "sha256": "b761bf859b3cf65a35c04239746de7e8c9518ed02778e4a9f2f35f4783fe85fe"
+    },
+    {
+      "path": "02_Presentation/演示文稿.pptx",
+      "bytes": 370839,
+      "sha256": "08406e7a6eb05b8201f2c8fec30d198e31df4afa13ace30836c0bb937aeb4695"
+    },
+    {
+      "path": "03_MVP_Source_Code/README.md",
+      "bytes": 1876,
+      "sha256": "2354d4de23cbda2cdb2dc387ac48754431bfeca1454afa4554bd697fed771480"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/.env.example",
+      "bytes": 149,
+      "sha256": "4eb402032627684548a9264a799a456dc5e70437088b0c17641f727160f20dbc"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/.gitignore",
+      "bytes": 156,
+      "sha256": "d1aae9f3b4d59182b696910937c50752d26d677d2d370071a68455f4b924053c"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/README.md",
+      "bytes": 2733,
+      "sha256": "d58f8f77fbb4a219da3996331ceb80cbd77fc59c2907d8ba3bd16452d0d9d000"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/ADAPTIVE_EXPLOIT_FINDER.md",
+      "bytes": 2310,
+      "sha256": "0e33f97407ac57efd483486804957d63b5fac7e0b903cb34824f3020dc9ae3e3"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/ARCHITECTURE.md",
+      "bytes": 20642,
+      "sha256": "03393e6204669409fda0727c400d677d055f39c0c5a6d9e958eb4cbeb8b8b9da"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/DEVELOPMENT_STATUS.md",
+      "bytes": 12492,
+      "sha256": "f3bde4f4c9affaf2f51ef3e38c3fdafd2b86ce64459b5776674717e808aa6e68"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/ENGINE_VALIDATION.md",
+      "bytes": 21074,
+      "sha256": "6207638ec4850351ac1c3bd06dbc7ac838c957242c1ff5006c41de572b897179"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/ENGINE_VALIDATION_RESULTS.json",
+      "bytes": 87458,
+      "sha256": "4414c1708cf184c7a5d07443cf270d093eed4feaf0d616ae1211427a0da705f7"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/FINAL_SUBMISSION_STATUS.md",
+      "bytes": 504,
+      "sha256": "d397a4ab1ad99d2b6f3c45c94fbfc62a69208faf71d86ccb25ca68152b7141a1"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/GLOBAL_LAYOUT_VERIFICATION.md",
+      "bytes": 5649,
+      "sha256": "3ef8b2a270c9fd2d3c4d512d334f2351114de0ffc11dbf97444e8aea7d4bf7fa"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PHASE04_COMPLETION_REPORT.md",
+      "bytes": 7957,
+      "sha256": "0ebeba3905b20a7aa7411e5745488b5e13dee1616a1f86fe289e03b49af82477"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PHASE04_VALIDATION_RESULTS.json",
+      "bytes": 2070919,
+      "sha256": "1ca81377f87251cc2ea1907b3f45f34d1cafb12afcba120dfbf33816ce081048"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PHASE05_BROWSER_RESULTS.json",
+      "bytes": 10292,
+      "sha256": "4f789d1ed736a9aa0f2e094dee4023e419eb4908a9ef3a7813c440267d021a4d"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PHASE05_COMPLETION_REPORT.md",
+      "bytes": 10845,
+      "sha256": "a211b7dee8ba344ba7f97c722946813f5a28e96c20da4678fb61f1b616313376"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PHASE05_VALIDATION_RESULTS.json",
+      "bytes": 3761,
+      "sha256": "6b797cbe472a698b597bda072378f5be618c55d198e5dc45fd22437ddee2b700"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PHASE_01_REQUIREMENTS.md",
+      "bytes": 30306,
+      "sha256": "e0806944e463fdd0e9312222f7bf90536e0b89a166a7f370691ea792892fdb36"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/PROJECT_CONTEXT.md",
+      "bytes": 13714,
+      "sha256": "e0e3527509f242a17482961debb42ff6aeef1219cf9a4e4da94a98a42f7be624"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/UI_RECOVERY_VERIFICATION.md",
+      "bytes": 6687,
+      "sha256": "e2fb25f3f4e854390238577c0bd9f31190769fdf3047d5e80718a19ffa377f73"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/superpowers/plans/2026-12-13-phase-01.md",
+      "bytes": 1963,
+      "sha256": "5cd4183c430d9d014d94f249ddd441e87128a698799366bfd5ff3a73c0e52a0f"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/docs/superpowers/plans/2026-12-13-phase-02.md",
+      "bytes": 2739,
+      "sha256": "dfdfc2df8e64eac1484a4ccee19e3e3300d3c8246f14fb20a0fdcb11a043f23b"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/eslint.config.js",
+      "bytes": 955,
+      "sha256": "943284b2deab40990f064e81c180b46a1e6673317eb20591197dcb171f0032ba"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/index.html",
+      "bytes": 584,
+      "sha256": "9628472e89700a1baf53825f14cb10e24cb48cbee3464a24196600e69ea86b42"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/package-lock.json",
+      "bytes": 147731,
+      "sha256": "d9b53fcec2ec6ff1c9f49a2d11e13a7a7c837af094c4f328f4cb5b333f6cd6c8"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/package.json",
+      "bytes": 1160,
+      "sha256": "d0f7fcf3d07f8ee78be10ea75bda2c86b8bd7fe313db2e56184d4a9ed555570b"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/DATA_SOURCES.md",
+      "bytes": 6107,
+      "sha256": "3ff12edc3b92c061b60056741555ced281b6379822ea42d138ff4f11524b5c76"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/NARRATION.md",
+      "bytes": 8995,
+      "sha256": "d27c8208407a20118ff9a660a1788fffa5e409b19bf727e65aaea7f58d17a7a3"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/NARRATION_FINAL.md",
+      "bytes": 7757,
+      "sha256": "c19a24c70a702d34cca160e4bedbe7309a0c146117c09fff896e0e0af74e8434"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/README.md",
+      "bytes": 4086,
+      "sha256": "74a81175299927165eef41e1a485899737f0fcbe8d439a9bef4a059695be54f3"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/RECORDING_GUIDE.md",
+      "bytes": 3754,
+      "sha256": "9207dae480d6ede6b41a652c705f67d77d3028161b3bc485a2e29df9b29b84da"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/STORYBOARD.md",
+      "bytes": 8669,
+      "sha256": "df6f010b0e0805712f6d90a6c16c9cd392d552703c8325f3c4afcd2b90ddc166"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/TELEPROMPTER.txt",
+      "bytes": 2475,
+      "sha256": "02d98bc8ac52febdca46faca50f66ef044b0fc6dc27b5dd48e9f0fbf4a8a1bd1"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/VALIDATION.md",
+      "bytes": 14504,
+      "sha256": "a2e9f9a155d444502f85b566d4bff585bec3112155064b3a715d6681b9ba7f00"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/adaptive-a.png",
+      "bytes": 338715,
+      "sha256": "722da3cdee9bc256173eb498557f941a4e8f469a8d27832365904ee6c8f1558b"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/comparison-ab.png",
+      "bytes": 297716,
+      "sha256": "ef39c990da1c126a7022f66590eccbe9cfa2c59c58d984668e1537f63a012bb5"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/comparison-single-ab.png",
+      "bytes": 262474,
+      "sha256": "2f5bee6cb5bb7cf667c4acdd66d0d190c23e214d2eed405423dc6a7420d770dd"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/designer-a.png",
+      "bytes": 347259,
+      "sha256": "d46ac017df3483dd58f47cb81b424789a08f322b3b936adc6ac2ae55dc5ef187"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/miners-a.png",
+      "bytes": 291010,
+      "sha256": "097b6672cc40ab3f7623a0ad3f9baedfefdece0f50ff771e936a675212c46c2c"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/overview-a.png",
+      "bytes": 338172,
+      "sha256": "fc3ea0949b8c19b869e03cc0c26565113488553565036416087b54a3fb5a2e99"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/stress-a.png",
+      "bytes": 321995,
+      "sha256": "4b92156a8418c46396363223a72aa341320c7211d188986cc77fc74dfde6590e"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/assets/ui/testing-a.png",
+      "bytes": 319103,
+      "sha256": "0c598de2c0a8d6f2d96bd460e520717991bd28f2940f149164e7c0926ab40158"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/index.html",
+      "bytes": 334,
+      "sha256": "b52cbcf0269817b7378968f2e84c244cd3189602ff3a523c9449e466c93889bb"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/public/narration-cleaned.mp3",
+      "bytes": 3715820,
+      "sha256": "782b0623b9037eadd8254df3996511efa28c6c8b7ec541018e0b7f0881df26ae"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/analyze-narration.py",
+      "bytes": 7568,
+      "sha256": "a0578da7dd570bd7b9b9022fe553cc867d8b1e79e2fde99d962c2ccc18b231fc"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/capture-keyframes.py",
+      "bytes": 9288,
+      "sha256": "01fc773226f081b6d8b972aae3ddbd8e1c0d8e174e4c6b334e5d5af57ac6a274"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/capture-ui-assets.py",
+      "bytes": 4681,
+      "sha256": "063e0596203fb819564617b5e18eaeee3b50913ad887fc4ef47a4139e14219f2"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/edit-narration.py",
+      "bytes": 15266,
+      "sha256": "b48d2476635c8c1a3e5c44216b043b16dcc630f4a2cc3f8811bcda7fd3b19395"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/export-mp4.py",
+      "bytes": 8192,
+      "sha256": "a86061992910f77f4b0043fec737265d6d00539783c1a7a78b4e3c0ff1637a9a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/generate-experiment-data.mjs",
+      "bytes": 24321,
+      "sha256": "40a88ce2d1aa492f8fc73f8699f7b3b350c5404a26abd7ff19df9147dadee57e"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/master-and-mix.py",
+      "bytes": 8625,
+      "sha256": "7eac81df28ab0aef4d0f1456a25445802cb8058f58aad159b307ad53a5ab2291"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/scripts/render-audio.py",
+      "bytes": 23164,
+      "sha256": "fde1bd9db3a8610338598d74459f7dfb634167da5e751d563daaae75520e2868"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/animations.ts",
+      "bytes": 2344,
+      "sha256": "783fd20c627444e54b20eb5b621c10c3018633cd88414474157d2a9503155ea7"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/audio-cues.ts",
+      "bytes": 4162,
+      "sha256": "1cab50fbf731893e83d71e576314f3971d144ad1e7edfdece091d5d0f7d0f033"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/audio.ts",
+      "bytes": 13002,
+      "sha256": "a36f1196f1432979a1cfdbe21860530dea518907cc471e8010e3f241b880a8ee"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/components/FilmStage.tsx",
+      "bytes": 2786,
+      "sha256": "0879c8bce182a458b60db1ada9014dfac5d7d60eb2144e932d4ae1e5af3bea51"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/components/Primitives.tsx",
+      "bytes": 6431,
+      "sha256": "9bb71ccc70442b068594d779e8c1d30e0245ea106eaf44b5fc856a9c79d7b682"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/data/experiment-results.ts",
+      "bytes": 162111,
+      "sha256": "dfe3b47f642c56ba522ab4c86ff9305696e5aa556538791a095a79adace8fbe8"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/data/narration-timing.json",
+      "bytes": 18265,
+      "sha256": "851ac330363d9e2189a3ff8b91f51cdc0373510bbe71ee5581fadd311c01dfcc"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/design-tokens.ts",
+      "bytes": 1202,
+      "sha256": "3587a5a0f464218a6bb03d21dc878520a2426f1c4c8b210a8efe58dc5e700e2a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/main.tsx",
+      "bytes": 361,
+      "sha256": "12ef65bc66b7035ef85b63abcf0e92f8d24cb8526a038511623deb1ee22616f6"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/player.tsx",
+      "bytes": 21870,
+      "sha256": "33b3b790f987da1d845de88ca9ea8e5250d3a4fd5dfd88c559803e1331d31640"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene01CrashBeforeFailure.tsx",
+      "bytes": 14757,
+      "sha256": "dcd7c471f9f5d8b141018dc41bae7d5f61477878cac27178d56b8d8a578e1563"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene02WhenIncentivesGoWrong.tsx",
+      "bytes": 20408,
+      "sha256": "44bb143220d118c3348c74d4186275f35eaf8fe28bdd10321841668a8e854a2e"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene03IntroducingProduct.tsx",
+      "bytes": 9794,
+      "sha256": "9b185065605b60088f28a4efd37c843bdaf0d020ec2c1b54a2bc9f65c9919f20"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene04FairComparison.tsx",
+      "bytes": 19794,
+      "sha256": "5f7d8b9356187fe76293d61054c3978f55e25e4b70a9617ef2ec642e4261e932"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene05AdaptiveExploitFinder.tsx",
+      "bytes": 21762,
+      "sha256": "a88b4ccce33f337116d4414ce6990967aa1bdb4c124d269f856d9c53dec7b521"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene06BatchStressAndBoundary.tsx",
+      "bytes": 20370,
+      "sha256": "c6f45352e6993a19829d1fa98939ca36150d7f090eef1787dfdd9b9c546e60a5"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene07RepairRetestVerify.tsx",
+      "bytes": 21128,
+      "sha256": "11de439a9a4d857ce8b7a5f972d2ac7fc90e556a0ae92e66393ccf4f87427663"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/scenes/Scene08BuiltForDevelopers.tsx",
+      "bytes": 9525,
+      "sha256": "e19542b3cb76b41dbf387e9eaf7595bacd76d3dfd44b84f4b59c403248dcd750"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/styles.css",
+      "bytes": 4513,
+      "sha256": "2f299a7f1d337e69a1f27db65cc985becf6c271eababafc6601cf11e75a9b1ec"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/timeline.ts",
+      "bytes": 5808,
+      "sha256": "8db42b47b089def1aaae93a32555425633e9f1039adfb417aede8c053ac1d822"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/tsconfig.json",
+      "bytes": 509,
+      "sha256": "d9729f1f3681a1c92b37c341d31c8d4c62f86e66021d71ab2713ad2934ff8b96"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/presentation/vite.config.ts",
+      "bytes": 521,
+      "sha256": "5ab8c1f3b6a15b195159fbbd8107d2526847964a4018f2053196c5ef6c7026d6"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/public/favicon.svg",
+      "bytes": 174,
+      "sha256": "60b1a9f7b8beb993b7d49f791b5a28abab9f087d566ca72cac4e8194c0a56f10"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/scripts/validate-engine.ts",
+      "bytes": 3932,
+      "sha256": "6219edc5aa5a090e8888e848c064997b46048983db4d845cccedcff73a4990fe"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/scripts/validate-release.ts",
+      "bytes": 4056,
+      "sha256": "c9aed8399328773b7d49f58ef6f8f5e10bc60792b7e685b675820748d5d21d5e"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/scripts/validate-stress.ts",
+      "bytes": 4520,
+      "sha256": "1c00f2fa3533e71c2ed2ebffb6e08d7e61d69b1b5de895238b4fab2c4a645407"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/App.tsx",
+      "bytes": 14253,
+      "sha256": "93a61e03cd96f69588572b7b1bc6a5fe95802d48b582a452f7b1749fed8fac7a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/AdaptiveExploitCard.tsx",
+      "bytes": 14769,
+      "sha256": "d7899763de2d85a55f4aebc7c62144e155bdd7a921ffa13265fe983c6093946f"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/MechanismEditor.tsx",
+      "bytes": 11968,
+      "sha256": "cdd40443456db88b43765221754777193830adc14d5ace4c9588d1edfddbd3e9"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/Metrics.tsx",
+      "bytes": 6204,
+      "sha256": "310824288e1190c2dfe144ee31f12ef01e1623f4d150998658cc77383c21524d"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/MinerNetwork.tsx",
+      "bytes": 8478,
+      "sha256": "0aebdbb7066467a2831b914509493a962103bf19f14758554a78a8526377328a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/Panel.tsx",
+      "bytes": 1132,
+      "sha256": "2e9d9a236dd693eba8c034f66b2af402a5286076cfac4b69190ae7d473a32a58"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/RegressionComparison.tsx",
+      "bytes": 10503,
+      "sha256": "89b0f7474bd31f7125dd68a51274223a60455914832564b4c96d8637a5ca240b"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/RewardChart.tsx",
+      "bytes": 12102,
+      "sha256": "7fd82f136b590c6c950fce8aba844d25c12af92a1f4f2e16b8c2d67c88dfdbdb"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/RiskReport.tsx",
+      "bytes": 9679,
+      "sha256": "5db45f8a73776f399a5cb632996dd5514aebc5f0b6287206f54baac2b6d8de8b"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/StressHeatmap.tsx",
+      "bytes": 20236,
+      "sha256": "563ef96285adea4e445e817151b9288435acd45d40e89519a65f5a416e8a601c"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/layout/DashboardLayout.tsx",
+      "bytes": 1530,
+      "sha256": "44bb9bc7469e6c16d9b1a5721f765529450550d3afcab95756d7b3e1f88f6baa"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/layout/Header.tsx",
+      "bytes": 3592,
+      "sha256": "04b817953a5f92185c93f9898c36f138145d85385997f565bf57271efcf76ba8"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/components/useStressFramework.ts",
+      "bytes": 5010,
+      "sha256": "fb3b14c53bb86c0b8f297e5f996cd0972483a4b190a3085e21b71bc5fa7d6f5e"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/data/miners.ts",
+      "bytes": 2072,
+      "sha256": "e33c89313273da63b4e515997b47f515bf003ef1643f128bba3e58581ae9691d"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/data/presets.ts",
+      "bytes": 2303,
+      "sha256": "b55495c9b7c5161d73c1057b5e70a71c776bd4be62567796500a591e768310d0"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/analyzer.ts",
+      "bytes": 4189,
+      "sha256": "779ddb4a1682dcc58d2fc38661d59caf81a202050b2464b222f1e71ca67d593a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/boundary.ts",
+      "bytes": 4709,
+      "sha256": "2921fe19a6427789d8495ebf5bb47ee046705f478ef3d8d19ef9478a1eb3d5d6"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/comparisons.ts",
+      "bytes": 5033,
+      "sha256": "fb2b56a9b32f3fab695ff73e38f1c4c0ed1083eb1c61ff4e708a65b1868b1105"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/index.ts",
+      "bytes": 949,
+      "sha256": "411b88605bdd15bf013b03c2c265c2d71ee5a18f45229a3c50ebd451806bee40"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/optimizer.ts",
+      "bytes": 6625,
+      "sha256": "816e5dba7425b6c25e7e3193a7a8826ea3ac245eef42933effaecc6cc9f346a7"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/regression.ts",
+      "bytes": 3350,
+      "sha256": "8edcd55b81766ea3c01513f1367990a982a73cc3f3c7b6fc331f47f949a936c0"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/rewards.ts",
+      "bytes": 2839,
+      "sha256": "f7fb7eb9865f90eb869725b6faa5844df0b2af2b387914b18c7ba59f0e169f64"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/scoring.ts",
+      "bytes": 1496,
+      "sha256": "49bf21e637f654f633b21753b06e3d8bd536f2e94ccb00128d287d17262c29ea"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/simulation.ts",
+      "bytes": 1915,
+      "sha256": "e22df154b8b41ca8be4e4acf47e187522032f8d7486ed0db8b1cabf5dcea4cf1"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/stress.ts",
+      "bytes": 9757,
+      "sha256": "bdfca40ecbfd7d07d8237522ee6f2ec3d48cfbfe7e4261d987c747eb5cec8f1a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/types.ts",
+      "bytes": 8553,
+      "sha256": "c624d65fc0a4353f31af3681f797a131c0ccfb9adc75cb762f4f3eee000354e0"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/engine/validation.ts",
+      "bytes": 3941,
+      "sha256": "9b7b777cc47010acf18558232d7e9cff74a2a9700418a46f0d700983d854519c"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/index.css",
+      "bytes": 49979,
+      "sha256": "2bfc2efad30692513c072b7302eaeeba29d970d00d4ae5c39807cb3e53d873be"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/main.tsx",
+      "bytes": 301,
+      "sha256": "6962a5f41f01f213511ad0389af5e40a2e43a0f3e8ee0cea4d2ef1866963e910"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/utils/format.ts",
+      "bytes": 1896,
+      "sha256": "d39ff0b5f54bd68de51656e82409f2d8e85e6020cfa69f828a962ea2c8b96ec7"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/utils/presentation.ts",
+      "bytes": 5463,
+      "sha256": "e6e49b5a7f27d4ff1cf0f326d933604203e63f84f0a38e055ca7acf62a04a7b9"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/src/utils/weights.ts",
+      "bytes": 3053,
+      "sha256": "cec09f01c133366d4b2c322a0d8cc9a12f1f10f487412bdee2bcc27ba3149d5b"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tests/economy.test.ts",
+      "bytes": 3647,
+      "sha256": "e7a265a983507e3a8fb9c81c53429a06b0e0f15eb681968a9b0671aeb5c41932"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tests/optimizer.test.ts",
+      "bytes": 3139,
+      "sha256": "6872ff0b6bc7cea1de596a7ee9fd8c17ec732a183860e4c7ab98e29085b06b8f"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tests/phase02.test.ts",
+      "bytes": 14647,
+      "sha256": "fb70bb8f97dac381e68ac1031fb172dbcae4f8d8fff94decd05f63ade0cac227"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tests/presentation.test.ts",
+      "bytes": 1854,
+      "sha256": "ac05265d7512357992ffe5b42dea0d7538b3a85c143db6bc3ca8e944d75772d7"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tests/release.test.ts",
+      "bytes": 1325,
+      "sha256": "da6d44d57fc7d95557f9e5bcd70cc106f89b19c1d58400865e23805c4fdcbbf3"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tests/stress.test.ts",
+      "bytes": 10504,
+      "sha256": "72a37552473660b728221deb7a5813cf0cc2bf6323406525d553f1497bf10ec5"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tsconfig.app.json",
+      "bytes": 616,
+      "sha256": "194d23aefafe017bf3a21c55735d17b86cf548edbd4cddcf302a0b8224a164ca"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tsconfig.json",
+      "bytes": 107,
+      "sha256": "e8d6f7b50828db3953e21c7e92584f9206b3cd2551b4012507372afbb7fe9ce3"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tsconfig.node.json",
+      "bytes": 496,
+      "sha256": "3796a2f03917829e46972fcab47f0d183ce78016b17c145330c127b73524014c"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/tsconfig.test.json",
+      "bytes": 278,
+      "sha256": "13b51a99698266474dcc147e419477742558bd48615e0017dd0f250a9454eb2a"
+    },
+    {
+      "path": "03_MVP_Source_Code/项目完整源代码/vite.config.ts",
+      "bytes": 510,
+      "sha256": "61949f8e9f858e6d9d62f298fbe85e35d796abe5ac76225940bfb13b60e218fb"
+    },
+    {
+      "path": "04_Technical_Evidence/原始项目扫描清单.json",
+      "bytes": 67568,
+      "sha256": "9b63359f5fced24f727be41ad5898ed6a8a06615b62bade79d9f9337f9e99950"
+    },
+    {
+      "path": "04_Technical_Evidence/图表与可视化/AB_20格独立热力图.svg",
+      "bytes": 7186,
+      "sha256": "b3cf81b860656a3562c478d6b98068c0881a14f23f6bf9aebf82f94639d0b2cc"
+    },
+    {
+      "path": "04_Technical_Evidence/图表与可视化/已有HTML演示分镜总览.png",
+      "bytes": 1442979,
+      "sha256": "d313150abc87d1d5a4c9328df4751a99521301856df4ec08acce610f8a27c7f9"
+    },
+    {
+      "path": "04_Technical_Evidence/复现说明.md",
+      "bytes": 1679,
+      "sha256": "76e0e4e4f3b1a89b6130c800da1559de514c8382ba0ac8d2a08215cb128943e7"
+    },
+    {
+      "path": "04_Technical_Evidence/实验数据/ENGINE_VALIDATION_RESULTS.json",
+      "bytes": 87458,
+      "sha256": "4414c1708cf184c7a5d07443cf270d093eed4feaf0d616ae1211427a0da705f7"
+    },
+    {
+      "path": "04_Technical_Evidence/实验数据/FINAL_VALIDATION_RESULTS.json",
+      "bytes": 3761,
+      "sha256": "6b797cbe472a698b597bda072378f5be618c55d198e5dc45fd22437ddee2b700"
+    },
+    {
+      "path": "04_Technical_Evidence/实验数据/PHASE04_VALIDATION_RESULTS.json",
+      "bytes": 2070919,
+      "sha256": "1ca81377f87251cc2ea1907b3f45f34d1cafb12afcba120dfbf33816ce081048"
+    },
+    {
+      "path": "04_Technical_Evidence/实验数据/PHASE05_BROWSER_RESULTS.json",
+      "bytes": 10292,
+      "sha256": "4f789d1ed736a9aa0f2e094dee4023e419eb4908a9ef3a7813c440267d021a4d"
+    },
+    {
+      "path": "04_Technical_Evidence/实验数据/PHASE05_VALIDATION_RESULTS.json",
+      "bytes": 3762,
+      "sha256": "de6e85025b844482bb5511a8984d8d00a27804cf617ab5ac313023a0904d28a5"
+    },
+    {
+      "path": "04_Technical_Evidence/实验数据/StandardScan_AB_648场景.csv",
+      "bytes": 61468,
+      "sha256": "01b19fa25d8ca3e2927342a88d9a9c71ff79dc5534f577370225ae3595eabf14"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/ADAPTIVE_EXPLOIT_FINDER.md",
+      "bytes": 2310,
+      "sha256": "0e33f97407ac57efd483486804957d63b5fac7e0b903cb34824f3020dc9ae3e3"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/ARCHITECTURE.md",
+      "bytes": 20642,
+      "sha256": "03393e6204669409fda0727c400d677d055f39c0c5a6d9e958eb4cbeb8b8b9da"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/DEVELOPMENT_STATUS.md",
+      "bytes": 12492,
+      "sha256": "f3bde4f4c9affaf2f51ef3e38c3fdafd2b86ce64459b5776674717e808aa6e68"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/ENGINE_VALIDATION.md",
+      "bytes": 21074,
+      "sha256": "6207638ec4850351ac1c3bd06dbc7ac838c957242c1ff5006c41de572b897179"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/GLOBAL_LAYOUT_VERIFICATION.md",
+      "bytes": 5649,
+      "sha256": "3ef8b2a270c9fd2d3c4d512d334f2351114de0ffc11dbf97444e8aea7d4bf7fa"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/PHASE04_COMPLETION_REPORT.md",
+      "bytes": 7957,
+      "sha256": "0ebeba3905b20a7aa7411e5745488b5e13dee1616a1f86fe289e03b49af82477"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/PHASE05_COMPLETION_REPORT.md",
+      "bytes": 10845,
+      "sha256": "a211b7dee8ba344ba7f97c722946813f5a28e96c20da4678fb61f1b616313376"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/PHASE_01_REQUIREMENTS.md",
+      "bytes": 30306,
+      "sha256": "e0806944e463fdd0e9312222f7bf90536e0b89a166a7f370691ea792892fdb36"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/PROJECT_CONTEXT.md",
+      "bytes": 13714,
+      "sha256": "e0e3527509f242a17482961debb42ff6aeef1219cf9a4e4da94a98a42f7be624"
+    },
+    {
+      "path": "04_Technical_Evidence/技术验证报告/UI_RECOVERY_VERIFICATION.md",
+      "bytes": 6687,
+      "sha256": "e2fb25f3f4e854390238577c0bd9f31190769fdf3047d5e80718a19ffa377f73"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-A-stress-text.txt",
+      "bytes": 7453,
+      "sha256": "ac9e37102a551aabed630a6ab6356aa5ef3e313358f396b1710de253c24ee23d"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-B-overview-text.txt",
+      "bytes": 2032,
+      "sha256": "920667073c0804e508cde468b4eec8b4b0d23a04e73dd0c5de9bdb83df413fb2"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-B-regression-text.txt",
+      "bytes": 6557,
+      "sha256": "d7337f7a7720d30d0d307168bcc111f66cfd47d4e460ed521b3c9aca610c103a"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-buttons.json",
+      "bytes": 584,
+      "sha256": "bc2161780f4bf1f9094d61ad1a54d5b33f00948e68670ebaecea229deaaa34a8"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-comparison-before.txt",
+      "bytes": 5444,
+      "sha256": "d401d3aa7c4e47692706dab2bfab7c802efb75784bf20394b56781f20eb2650b"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-film-text.txt",
+      "bytes": 423,
+      "sha256": "2434d725f9b1d4b196c892f9a98e65b4a9ac7485f357fe16760e62da809fb88b"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/browser-initial-text.txt",
+      "bytes": 1998,
+      "sha256": "8939a1fe914aa8e8de74234349645cd1e8f7c0b7167e697721f520b914b8bd04"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/engine-tests.log",
+      "bytes": 5417,
+      "sha256": "aeca4b6c29305ea57297812b7400218bf873c5eab6d12772a1262a7cac751169"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/engine-validation.log",
+      "bytes": 43752,
+      "sha256": "dee91b05d1582050d138ad330b22fcf1240f131ae4b41534344e1a607aa79a5d"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/file-and-sensitive-audit.json",
+      "bytes": 400,
+      "sha256": "d3a0d6a8e584cf1eb0c643cc8cfc39e717d95ce8f1308ca0044f44e498d300ac"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/fresh-browser-checks.json",
+      "bytes": 1627,
+      "sha256": "3fd9dbe2e4515f376a8d822dd38c5803e3e4724bbfcd43603b79b124b439d6ea"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/fresh-checks.json",
+      "bytes": 882,
+      "sha256": "322be1b756a628996b1968c60b0a73c79849c846df9a169161699ab0db00499b"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/fresh-release-validation.log",
+      "bytes": 3761,
+      "sha256": "6b797cbe472a698b597bda072378f5be618c55d198e5dc45fd22437ddee2b700"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-build.log",
+      "bytes": 573,
+      "sha256": "3c939fba141242b42c9f46f1ccdb9e662ad05c5eb6580bf22837ec9c045744c6"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-engine.log",
+      "bytes": 43760,
+      "sha256": "730ecd7780f388c28c63772d511776008e41dd81c9bca9d4a7320d3683f6b993"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-install.log",
+      "bytes": 410,
+      "sha256": "218460f4802dfbe35514670c53d7f221a5856c46defaba90d6518d67826cc5a7"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-lint.log",
+      "bytes": 49,
+      "sha256": "b41a7fcb4f359a498b4358f9d47ebe59456ec0dfe03e6d0dddd62e0659761fe7"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-tests.log",
+      "bytes": 5409,
+      "sha256": "1c9c8868c34e3091b563d6dabc242c153daaf0987bd05e5e9bf3c296cf924311"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-typecheck.log",
+      "bytes": 67,
+      "sha256": "cb0695aff8262f062ba56691fbf9e85238c4a32dae1bd783bf147a265aca17bf"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-clone-verification.json",
+      "bytes": 308,
+      "sha256": "7121b5e4cbfe3027c718d65cb9f67d3f70a5497ee9c2fbe7c1b19e02535c15ba"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/github-public-access.json",
+      "bytes": 373,
+      "sha256": "310b9f8e36e31eebd6091b8ffa44ac8deaac2e972c7370cfbcc7567adcea068f"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/lint.log",
+      "bytes": 49,
+      "sha256": "b41a7fcb4f359a498b4358f9d47ebe59456ec0dfe03e6d0dddd62e0659761fe7"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/pptx-validation.json",
+      "bytes": 6832,
+      "sha256": "46ae13df125af71adfc84251ccd6f7d3bd375ade675f4999d5a8495177ad5148"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/presentation-build.log",
+      "bytes": 726,
+      "sha256": "39a6eca4ed2d79f5ffea859844de7eb243fdef7f6db1e6b9dbad4232d0a1aa2c"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/presentation-typecheck.log",
+      "bytes": 196,
+      "sha256": "224a12eec3355bd2122cd579d7f05cc2fba04c9bff0272b500ac5ac07cfc2a0c"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/production-build.log",
+      "bytes": 573,
+      "sha256": "9e615a94221cf79d2de545b5be088b3a6b04ed2c8b81b92278a4058ff4200d91"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/typecheck.log",
+      "bytes": 67,
+      "sha256": "cb0695aff8262f062ba56691fbf9e85238c4a32dae1bd783bf147a265aca17bf"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/video-mov-probe.json",
+      "bytes": 329,
+      "sha256": "b7c5b520a5e3f3a2144ce0a7d81fed53a89bdebe61bef988cff445f6cc4236c1"
+    },
+    {
+      "path": "04_Technical_Evidence/测试结果/video-mp4-probe.json",
+      "bytes": 329,
+      "sha256": "0edb8afadc296cfcdef804c63127f6c032526875c5a594ebcdca9991abfd956a"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/adaptive-a-HtVrFCz8.png",
+      "bytes": 338715,
+      "sha256": "722da3cdee9bc256173eb498557f941a4e8f469a8d27832365904ee6c8f1558b"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/comparison-ab-BJkdmNeq.png",
+      "bytes": 297716,
+      "sha256": "ef39c990da1c126a7022f66590eccbe9cfa2c59c58d984668e1537f63a012bb5"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/designer-a-DQAAUyS1.png",
+      "bytes": 347259,
+      "sha256": "d46ac017df3483dd58f47cb81b424789a08f322b3b936adc6ac2ae55dc5ef187"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/index-CsMkN2pO.css",
+      "bytes": 3560,
+      "sha256": "2531a6a56488b01b05df9752a15245751f9f0bf8b771aa0c7cfe42b2135d9c6c"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/index-DY54uLq_.js",
+      "bytes": 364630,
+      "sha256": "2fcb120da3d693bfcaeba0cf761f9ef966a6f6ebf5c29cd87f4a2fd66d380798"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/miners-a-BzbkyC3h.png",
+      "bytes": 291010,
+      "sha256": "097b6672cc40ab3f7623a0ad3f9baedfefdece0f50ff771e936a675212c46c2c"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/overview-a-wuUkRHRq.png",
+      "bytes": 338172,
+      "sha256": "fc3ea0949b8c19b869e03cc0c26565113488553565036416087b54a3fb5a2e99"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/stress-a-BXkRrszh.png",
+      "bytes": 321995,
+      "sha256": "4b92156a8418c46396363223a72aa341320c7211d188986cc77fc74dfde6590e"
+    },
+    {
+      "path": "05_Demo/HTML演示/assets/testing-a-B9VbWKll.png",
+      "bytes": 319103,
+      "sha256": "0c598de2c0a8d6f2d96bd460e520717991bd28f2940f149164e7c0926ab40158"
+    },
+    {
+      "path": "05_Demo/HTML演示/index.html",
+      "bytes": 434,
+      "sha256": "b2f715af0c306862cf65004ac624d5638c4f5db71561a5efc97b34c8ffb345ec"
+    },
+    {
+      "path": "05_Demo/HTML演示/narration-cleaned.mp3",
+      "bytes": 3715820,
+      "sha256": "782b0623b9037eadd8254df3996511efa28c6c8b7ec541018e0b7f0881df26ae"
+    },
+    {
+      "path": "05_Demo/MVP静态版/assets/charts-vendor-CLmT4W08.js",
+      "bytes": 443932,
+      "sha256": "b63159fade2a4ac8a2ec4e9f0fb97d77bddd7adfe69233389e84a6c502ce2d53"
+    },
+    {
+      "path": "05_Demo/MVP静态版/assets/index-B8x7DSKQ.css",
+      "bytes": 48518,
+      "sha256": "dbc174d6878aff92d6d97ab72d7ca631235b875b65ce22f49d9b9170e55cbc76"
+    },
+    {
+      "path": "05_Demo/MVP静态版/assets/index-C-9wJjtD.js",
+      "bytes": 103030,
+      "sha256": "6b71451f8b90dfb890d1480c5996168ae278ec22f918536406dd0b39792e0cfa"
+    },
+    {
+      "path": "05_Demo/MVP静态版/assets/react-vendor-CgAsef98.js",
+      "bytes": 222260,
+      "sha256": "6fe2416bf9c149f2191052a57040748c7a31e94826c9345fb5e7a9d9fb8774aa"
+    },
+    {
+      "path": "05_Demo/MVP静态版/favicon.svg",
+      "bytes": 174,
+      "sha256": "60b1a9f7b8beb993b7d49f791b5a28abab9f087d566ca72cac4e8194c0a56f10"
+    },
+    {
+      "path": "05_Demo/MVP静态版/index.html",
+      "bytes": 854,
+      "sha256": "d344384acd444de164c533334c8054325747b387d325b745e924f76709622ea9"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-1-总览.png",
+      "bytes": 230031,
+      "sha256": "00d1587448057d109a0c60ff8c065b3a28326547cba47cc12387fd09fca1e4b1"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-2-机制设计.png",
+      "bytes": 164100,
+      "sha256": "3b4ad13bb84802ff8fcd9104cee89127a0cb71a1d443d007d9dc9d63288c6048"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-3-矿工模拟.png",
+      "bytes": 156897,
+      "sha256": "f975a2b2c3b9597554f0f2f639c3370e97f127ddc4034ba93a5990edc43efc89"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-4-攻击诊断.png",
+      "bytes": 377421,
+      "sha256": "2f743d4c3e6240fd281a6ffa0e989800313063a434670e63ae828b0d8ac7a640"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-5-对比分析.png",
+      "bytes": 209927,
+      "sha256": "a87ff7193cb19772ca8e7ddae8311e385901c9ad0d673db19c604d53c5bee19f"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-A-324.png",
+      "bytes": 652978,
+      "sha256": "0938e07fa41486bed1ede601f11f8dac3fa97e9746a78881a24daa853a508f8d"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-AB-regression.png",
+      "bytes": 597666,
+      "sha256": "e2c8f433e8979f292575ea37e5c0ac96ac6d72c4f62b1f2cf50bd76deaabfc17"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-B-overview.png",
+      "bytes": 235300,
+      "sha256": "193e09dad03336f107fb291afd54077bee7ec8cc07c17a977d243aafea64d1be"
+    },
+    {
+      "path": "05_Demo/备用演示截图/final-HTML-player.png",
+      "bytes": 85373,
+      "sha256": "ad3b1684de6f94a3b3da05fdd841ce64b7965a5aa640c8de4cc6bacd51c81294"
+    },
+    {
+      "path": "05_Demo/演示视频_1080p_兼容版.mp4",
+      "bytes": 14696036,
+      "sha256": "dfcecb6507a50effdd58c5afb696f727bc09444308311d43d474c2fdbdc730ab"
+    },
+    {
+      "path": "05_Demo/演示视频_4K_原始成品.mov",
+      "bytes": 82954734,
+      "sha256": "28c135eb20b15d30a6fff1fa77b17bce86bb44542965c19c3d7af954efd60e15"
+    },
+    {
+      "path": "06_Pitch/核心创新点.md",
+      "bytes": 643,
+      "sha256": "9457d3853e498928388d8fbc70b1e12e5069dd45b556044cefd79e98aff04365"
+    },
+    {
+      "path": "06_Pitch/演示操作指南.md",
+      "bytes": 2012,
+      "sha256": "824931be36698f1c8591dff5a14a8a7c47d5b43a02227cc24cde49121dc46d5d"
+    },
+    {
+      "path": "06_Pitch/评委问答.md",
+      "bytes": 2818,
+      "sha256": "b9407f70e74f96b9a11c8c42f3a532e847a9aca90d38ef7471beb64aa3b881e9"
+    },
+    {
+      "path": "06_Pitch/路演讲稿.md",
+      "bytes": 2903,
+      "sha256": "533aac5eb6e041abf1f29fa7e30626bc6159d47547339287e9c8b1aaf1ae1499"
+    },
+    {
+      "path": "07_Submission_Report.md",
+      "bytes": 9554,
+      "sha256": "d786e4a388a13e31873a0b87107b428c01acbb7d2229a67c21caae8b68361a0f"
+    }
+  ]
+}
