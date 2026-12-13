@@ -11,7 +11,7 @@ Bittensor 子网激励规则的链下对抗测试工具，提供经济仿真、�
 
 - **Project MVP:** https://ossr39554-ui.github.io/subnet-crash-test/
 - **Ideathon Proposal:** [正式方案 PDF](https://ossr39554-ui.github.io/subnet-crash-test/proposal.pdf) · [Markdown](submission/proposal/项目方案.md)
-- **Demo Deck:** [路演 PDF](https://ossr39554-ui.github.io/subnet-crash-test/deck.pdf) · [可编辑 PPTX](submission/deck/演示文稿.pptx)
+- **Demo Deck + 中文讲解视频:** [统一路演入口](https://ossr39554-ui.github.io/subnet-crash-test/deck.html) · [路演 PDF](https://ossr39554-ui.github.io/subnet-crash-test/deck.pdf) · [可编辑 PPTX](submission/deck/演示文稿.pptx)
 - **项目讲解视频:** [1080p MP4](https://github.com/ossr39554-ui/subnet-crash-test/releases/download/v0.9.0-submission/subnet-crash-test-demo.mp4)
 - **原片及完整交付包:** [GitHub Release](https://github.com/ossr39554-ui/subnet-crash-test/releases/tag/v0.9.0-submission)
 - **实验与技术证据:** [原始数据、图表和验证日志](submission/evidence/)
