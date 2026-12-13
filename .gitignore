@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.tsbuildinfo
+output/
+.playwright-cli/
+.workbuddy/
+.vscode/*
+!.vscode/extensions.json
+*.log
